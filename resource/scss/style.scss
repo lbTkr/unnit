@@ -3,7 +3,7 @@
 @import "common";
 
 #mainPage{
-    padding:0 0 6.4rem;
+    padding:$header-height 0 6.4rem;
     .main-swiper{
         height:91.73vw;
         .swiper-pagination{

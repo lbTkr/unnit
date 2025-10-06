@@ -3,8 +3,14 @@
 #mainHeader{
     display:flex;
     justify-content:space-between;
+    position:fixed;
+    z-index:100;
+    top:0;
+    left:0;
+    right:0;
     height:$header-height;
     padding:$header-padding;
+    background:$bg-white-fff;
     .logo{
         width:4.4rem;
         background-image:$unnit-logo;
@@ -30,6 +36,51 @@
         }
     }
 }
+//서브 헤더
+#subHeader{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    position:relative;
+    height:$header-height;
+    padding:$header-padding;
+    background:$bg-white-fff;
+    .hd-tlt{
+        margin-left:2.4rem;
+        font:700 2rem/2.1rem "Pretendard";
+    }
+    .btn-back{
+        display:block;
+        left:2rem;
+        position:absolute;
+        width:2.4rem;
+        height:2.4rem;
+        background:url(./../images/icon/ico_back.svg) center no-repeat;
+        overflow:hidden;
+        span{
+            display:block;
+            text-indent:-9999rem;;
+        }
+    }
+    .progress{
+        position:absolute;
+        top:0;
+        left:0;
+        right:0;
+        height:0.4rem;
+        background:#d9d9d9;
+        .now{
+            display:block;
+            position:absolute;
+            left:0;
+            top:0;
+            width:var(--progress);
+            height:0.4rem;
+            background:#212121;
+        }
+    }
+}
+
 
 //FOOTER==========================================
 //하단 유틸메뉴
@@ -42,6 +93,7 @@
     left:0;
     right:0;
     padding:0.7rem 2.5rem;
+    background:$bg-white-fff;
     button{
         display:flex;
         flex-direction:column;
