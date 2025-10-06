@@ -1,0 +1,94 @@
+//HEADER==========================================
+//메인페이지 헤더
+#mainHeader{
+    display:flex;
+    justify-content:space-between;
+    height:$header-height;
+    padding:$header-padding;
+    .logo{
+        width:4.4rem;
+        background-image:$unnit-logo;
+        background-repeat:no-repeat;
+        overflow:hidden;
+        a {
+            display:block;
+            width:100%;
+            text-indent:-9999rem;
+        }
+    }
+    .btn-noti{
+        width:2.4rem;
+        height:2.4rem;
+        margin-right:-0.9rem;
+        background-image:$ico-noti;
+        background-repeat:no-repeat;
+        background-position:center;
+        overflow:hidden;
+        span{
+            display:block;
+            text-indent:-9999rem;
+        }
+    }
+}
+
+//FOOTER==========================================
+//하단 유틸메뉴
+#utilMenu{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    position:fixed;
+    bottom:0;
+    left:0;
+    right:0;
+    padding:0.7rem 2.5rem;
+    button{
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        justify-content:center;
+        position:relative;
+        width:7.5rem;
+        height:5rem;
+        padding:3.5rem 0 0.3rem;
+        &::after{
+            content:'';
+            display:block;
+            position:absolute;
+            top:0.3rem;
+            left:50%;
+            width:3.2rem;
+            height:3.2rem;
+            margin-left:-1.6rem;
+            background-color:#aeaeae;
+            -webkit-mask-repeat:no-repeat;
+            -webkit-mask-position:center;
+            -webkit-mask-size:auto;
+            mask-repeat:no-repeat;
+            mask-position:center;
+            mask-size:auto;
+        }
+        &.home::after{
+            -webkit-mask-image:url(./../images/icon/material-symbols_home-rounded.svg);
+            mask-image:url(./../images/icon/material-symbols_home-rounded.svg);
+        }
+        &.msg::after{
+            -webkit-mask-image:url(./../images/icon/majesticons_chat.svg);
+            mask-image:url(./../images/icon/majesticons_chat.svg);
+        }
+        &.myInfo::after{
+            -webkit-mask-image:url(./../images/icon/iconamoon_profile-fill.svg);
+            mask-image:url(./../images/icon/iconamoon_profile-fill.svg);
+        }
+        span{
+            font-size:1rem;
+            color:#aeaeae;
+        }
+        &.on::after{
+            background-color:#000;
+        }
+        &.on span{
+            color:#000;
+        }
+    }
+}
