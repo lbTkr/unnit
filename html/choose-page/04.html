@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>언닛</title>
+    <link rel="stylesheet" href="./../../resource/css/util/air-datepicker.css">
     <link rel="stylesheet" href="./../../resource/css/style.css">
 </head>
 <body>
@@ -23,104 +24,57 @@
 
             <!-- 옵션 선택 -->
             <section class="box-opt no-pd">
-                <p class="box-tit">어디에 사용하나요?</p>
+                <p class="box-tit">희망 일자</p>
+
+                <div class="set-opt" id="calendar">
+                    <!-- 달력 컴포넌트 삽입 -->
+                </div>
+            </section>
+            <!-- // -->
+            <section class="box-opt no-pd">
+                <p class="box-tit">희망 시간</p>
 
                 <div class="set-opt">
-                    <ul>
+                    <ul class="round-list">
                         <li>
-                            <div>가정집</div>
-                            <div class="cmp-radio">
+                            <div>오전 08:00 - 12:00</div>
+                            <div class="cmp-chkbox2">
                                 <label>
-                                    <input type="radio" name="usePlace">
-                                    <span>가정집 선택</span>
+                                    <input type="checkbox">
+                                    <span> 선택</span>
                                 </label>
                             </div>
                         </li>
                         <li>
-                            <div>사업장</div>
-                            <div class="cmp-radio">
+                            <div>오후 12:00 - 18:00</div>
+                            <div class="cmp-chkbox2">
                                 <label>
-                                    <input type="radio" name="usePlace">
-                                    <span>사업장 선택</span>
+                                    <input type="checkbox">
+                                    <span> 선택</span>
+                                </label>
+                            </div>
+                        </li>
+                        <li>
+                            <div>저녁 18:00 - 22:00</div>
+                            <div class="cmp-chkbox2">
+                                <label>
+                                    <input type="checkbox">
+                                    <span> 선택</span>
+                                </label>
+                            </div>
+                        </li>
+                        <li>
+                            <div>모든 시간 가능</div>
+                            <div class="cmp-chkbox2">
+                                <label>
+                                    <input type="checkbox">
+                                    <span> 선택</span>
                                 </label>
                             </div>
                         </li>
                     </ul>
                 </div>
             </section>
-            <!-- // -->
-            <section class="box-opt">
-                <p class="box-tit">3m 이상의 높은 곳에 있나요?</p>
-
-                <div class="set-opt">
-                    <ul>
-                        <li>
-                            <div>예</div>
-                            <div class="cmp-radio">
-                                <label>
-                                    <input type="radio" name="useHeight">
-                                    <span>예 선택</span>
-                                </label>
-                            </div>
-                        </li>
-                        <li>
-                            <div>아니오</div>
-                            <div class="cmp-radio">
-                                <label>
-                                    <input type="radio" name="useHeight">
-                                    <span>아니오 선택</span>
-                                </label>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-            </section>
-            <!-- // -->
-            <section class="box-opt">
-                <p class="box-tit">몇 평형 에어컨인가요?(중복선택 가능)</p>
-
-                <div class="set-opt">
-                    <ul>
-                        <li>
-                            <div>10평 미만</div>
-                            <div class="cmp-chkbox">
-                                <label>
-                                    <input type="checkbox">
-                                    <span>10평 미만 선택</span>
-                                </label>
-                            </div>
-                        </li>
-                        <li>
-                            <div>10 - 20평</div>
-                            <div class="cmp-chkbox">
-                                <label>
-                                    <input type="checkbox">
-                                    <span>10 - 20평 선택</span>
-                                </label>
-                            </div>
-                        </li>
-                        <li>
-                            <div>20 - 30평</div>
-                            <div class="cmp-chkbox">
-                                <label>
-                                    <input type="checkbox">
-                                    <span>20 - 30평 선택</span>
-                                </label>
-                            </div>
-                        </li>
-                        <li>
-                            <div>30평 이상</div>
-                            <div class="cmp-chkbox">
-                                <label>
-                                    <input type="checkbox">
-                                    <span>30평 이상 선택</span>
-                                </label>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-            </section>
-            <!-- // -->
         </main>
 
         <footer id="btnArea">
@@ -131,6 +85,34 @@
     </div>
 
     <script src="./../../resource/js/header.js"></script>
-    <script></script>
+    <script src="./../../resource/node_modules/air-datepicker/air-datepicker.js"></script>
+    <script>
+        new AirDatepicker('#calendar', {
+            inline: true,
+            dateFormat: 'yyyy-MM-dd',
+            selectedDates: [new Date()],
+            toggleSelected: false,
+            isMobile: true,
+            minDate: new Date(),
+            locale: {
+                days: ['일요일', '월요일', '화요일', '수요일', '목요일', '금요일', '토요일'],
+                daysShort: ['일', '월', '화', '수', '목', '금', '토'],
+                daysMin: ['일', '월', '화', '수', '목', '금', '토'],
+                months: ['1월', '2월', '3월', '4월', '5월', '6월', '7월', '8월', '9월', '10월', '11월', '12월'],
+                monthsShort: ['1월', '2월', '3월', '4월', '5월', '6월', '7월', '8월', '9월', '10월', '11월', '12월'],
+                today: '오늘',
+                // clear: '초기화',
+                dateFormat: 'yyyy-MM-dd',
+                timeFormat: 'hh:mm AA',
+                firstDay: 0
+            },
+            navTitles: {
+                days(dp) {
+                    const d = dp.viewDate || dp.selectedDates[0] || new Date();
+                    return d.toLocaleDateString('ko-KR', { year: 'numeric', month: 'long' }); // → 2025년 10월
+                }
+            }
+        });
+    </script>
 </body>
 </html>

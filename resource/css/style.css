@@ -186,7 +186,10 @@ input[type=submit] {
   -webkit-box-pack: justify;
       -ms-flex-pack: justify;
           justify-content: space-between;
-  position: relative;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
   height: 4.8rem;
   padding: 1.1rem 2rem;
   background: #fff;
@@ -338,8 +341,8 @@ footer#btnArea .btn-action span {
 }
 
 main {
-  padding: 0 2rem;
   /*메인페이지*/
+  /*서브섹션*/
 }
 main#mainPage {
   padding: 4.8rem 0 6.4rem;
@@ -419,6 +422,9 @@ main#mainPage .quick-link a {
 main#mainPage .quick-link [class^=col-] {
   width: calc((100% - 1.1rem) / 2);
 }
+main#mainSec {
+  padding: 0 2rem 12rem;
+}
 
 /*타이틀*/
 .box-opt {
@@ -466,6 +472,23 @@ main#mainPage .quick-link [class^=col-] {
 }
 .set-opt ul li div:first-of-type {
   font: 400 1.8rem/1.2 "Pretendard";
+}
+.set-opt ul.round-list {
+  padding: 0.8rem 1.6rem;
+  border: 1px solid #cdcdcd;
+  border-radius: 1.6rem;
+  gap: 0;
+}
+.set-opt ul.round-list li {
+  position: relative;
+  padding: 1.2rem 1rem;
+}
+.set-opt ul.round-list li div:first-of-type {
+  font: 400 1.6rem/1.2 "Pretendard";
+  color: #212121;
+}
+.set-opt ul.round-list li + li {
+  border-top: 1px solid rgba(33, 33, 33, 0.15);
 }
 
 /*수량선택 컴포넌트*/
@@ -569,6 +592,37 @@ main#mainPage .quick-link [class^=col-] {
 }
 .cmp-chkbox label input:checked + span {
   background-color: #212121;
+}
+
+.cmp-chkbox2 label {
+  display: block;
+  width: 2.4rem;
+  height: 2.4rem;
+}
+.cmp-chkbox2 label input {
+  display: block;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+}
+.cmp-chkbox2 label input + span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  -webkit-mask-image: url(./../images/icon/ico_check.svg);
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-image: url(./../images/icon/ico_check.svg);
+  mask-repeat: no-repeat;
+  mask-position: center;
+  background: #cdcdcd;
+  color: transparent;
+  overflow: hidden;
+}
+.cmp-chkbox2 label input:checked + span {
+  background: #212121;
 }
 
 /*라디오 컴포넌트**************************/
