@@ -174,10 +174,10 @@ main{
                 background-size:2rem;
             }
             &.check::before{
-                background-image:url(./../images/icon/ico_check_filled.svg);
+                background-image:url(./../images/icon/comm/ico_check_filled.svg);
             }
             &.location::before{
-                background-image:url(./../images/icon/ico_location_filled.svg);
+                background-image:url(./../images/icon/comm/ico_location_filled.svg);
             }
             .text{
                 display:flex;
@@ -197,7 +197,7 @@ main{
                 width:3rem;
                 height:4.4rem;
                 margin-left:auto;
-                background:url(./../images/icon/ico_edit.svg) no-repeat 100% center;
+                background:url(./../images/icon/comm/ico_edit.svg) no-repeat 100% center;
             }
         }
     }
@@ -248,7 +248,7 @@ main{
                     width:1.6rem;
                     height:1.6rem;
                     margin-top:-0.2rem;
-                    background:url(./../images/icon/ico_arrow_right.svg) no-repeat center;
+                    background:url(./../images/icon/comm/ico_arrow_right.svg) no-repeat center;
                 }
             }
         }
@@ -454,10 +454,10 @@ main{
                 display:block;
                 width:100%;
                 height:100%;
-                -webkit-mask-image:url(./../images/icon/ico_check.svg);
+                -webkit-mask-image:url(./../images/icon/comm/ico_check.svg);
                 -webkit-mask-repeat:no-repeat;
                 -webkit-mask-position:center;
-                mask-image:url(./../images/icon/ico_check.svg);
+                mask-image:url(./../images/icon/comm/ico_check.svg);
                 mask-repeat:no-repeat;
                 mask-position:center;
                 background-color:#cdcdcd;
@@ -486,10 +486,10 @@ main{
                 display:block;
                 width:100%;
                 height:100%;
-                -webkit-mask-image:url(./../images/icon/ico_check.svg);
+                -webkit-mask-image:url(./../images/icon/comm/ico_check.svg);
                 -webkit-mask-repeat:no-repeat;
                 -webkit-mask-position:center;
-                mask-image:url(./../images/icon/ico_check.svg);
+                mask-image:url(./../images/icon/comm/ico_check.svg);
                 mask-repeat:no-repeat;
                 mask-position:center;
                 background:#cdcdcd;

@@ -175,7 +175,7 @@ i, address {
   width: 2.4rem;
   height: 2.4rem;
   margin-right: -0.9rem;
-  background-image: url(./../images/icon/ri_notification-2-line.svg);
+  background-image: url(./../images/icon/comm/ri_notification-2-line.svg);
   background-repeat: no-repeat;
   background-position: center;
   overflow: hidden;
@@ -213,7 +213,7 @@ i, address {
   position: absolute;
   width: 2.4rem;
   height: 2.4rem;
-  background: url(./../images/icon/ico_arrow_left.svg) center no-repeat;
+  background: url(./../images/icon/comm/ico_arrow_left.svg) center no-repeat;
   overflow: hidden;
 }
 #subHeader .btn-back span {
@@ -329,16 +329,16 @@ footer#btnArea .btn-action span {
   mask-size: auto;
 }
 #utilMenu button.home::after {
-  -webkit-mask-image: url(./../images/icon/material-symbols_home-rounded.svg);
-  mask-image: url(./../images/icon/material-symbols_home-rounded.svg);
+  -webkit-mask-image: url(./../images/icon/comm/material-symbols_home-rounded.svg);
+  mask-image: url(./../images/icon/comm/material-symbols_home-rounded.svg);
 }
 #utilMenu button.msg::after {
-  -webkit-mask-image: url(./../images/icon/majesticons_chat.svg);
-  mask-image: url(./../images/icon/majesticons_chat.svg);
+  -webkit-mask-image: url(./../images/icon/comm/majesticons_chat.svg);
+  mask-image: url(./../images/icon/comm/majesticons_chat.svg);
 }
 #utilMenu button.myInfo::after {
-  -webkit-mask-image: url(./../images/icon/iconamoon_profile-fill.svg);
-  mask-image: url(./../images/icon/iconamoon_profile-fill.svg);
+  -webkit-mask-image: url(./../images/icon/comm/iconamoon_profile-fill.svg);
+  mask-image: url(./../images/icon/comm/iconamoon_profile-fill.svg);
 }
 #utilMenu button span {
   font-size: 1rem;
@@ -543,10 +543,10 @@ main#estimateSec {
   background-size: 2rem;
 }
 .service-detail .ico-line li.check::before {
-  background-image: url(./../images/icon/ico_check_filled.svg);
+  background-image: url(./../images/icon/comm/ico_check_filled.svg);
 }
 .service-detail .ico-line li.location::before {
-  background-image: url(./../images/icon/ico_location_filled.svg);
+  background-image: url(./../images/icon/comm/ico_location_filled.svg);
 }
 .service-detail .ico-line li .text {
   display: -webkit-box;
@@ -571,7 +571,7 @@ main#estimateSec {
   width: 3rem;
   height: 4.4rem;
   margin-left: auto;
-  background: url(./../images/icon/ico_edit.svg) no-repeat 100% center;
+  background: url(./../images/icon/comm/ico_edit.svg) no-repeat 100% center;
 }
 .service-detail .box-line {
   display: -webkit-box;
@@ -643,7 +643,7 @@ main#estimateSec {
   width: 1.6rem;
   height: 1.6rem;
   margin-top: -0.2rem;
-  background: url(./../images/icon/ico_arrow_right.svg) no-repeat center;
+  background: url(./../images/icon/comm/ico_arrow_right.svg) no-repeat center;
 }
 .service-detail + .service-detail {
   margin-top: 0.8rem;
@@ -900,10 +900,10 @@ main#estimateSec {
   display: block;
   width: 100%;
   height: 100%;
-  -webkit-mask-image: url(./../images/icon/ico_check.svg);
+  -webkit-mask-image: url(./../images/icon/comm/ico_check.svg);
   -webkit-mask-repeat: no-repeat;
   -webkit-mask-position: center;
-  mask-image: url(./../images/icon/ico_check.svg);
+  mask-image: url(./../images/icon/comm/ico_check.svg);
   mask-repeat: no-repeat;
   mask-position: center;
   background-color: #cdcdcd;
@@ -930,10 +930,10 @@ main#estimateSec {
   display: block;
   width: 100%;
   height: 100%;
-  -webkit-mask-image: url(./../images/icon/ico_check.svg);
+  -webkit-mask-image: url(./../images/icon/comm/ico_check.svg);
   -webkit-mask-repeat: no-repeat;
   -webkit-mask-position: center;
-  mask-image: url(./../images/icon/ico_check.svg);
+  mask-image: url(./../images/icon/comm/ico_check.svg);
   mask-repeat: no-repeat;
   mask-position: center;
   background: #cdcdcd;

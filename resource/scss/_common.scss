@@ -58,7 +58,7 @@
         position:absolute;
         width:2.4rem;
         height:2.4rem;
-        background:url(./../images/icon/ico_arrow_left.svg) center no-repeat;
+        background:url(./../images/icon/comm/ico_arrow_left.svg) center no-repeat;
         overflow:hidden;
         span{
             display:block;
@@ -160,16 +160,16 @@ footer{
             mask-size:auto;
         }
         &.home::after{
-            -webkit-mask-image:url(./../images/icon/material-symbols_home-rounded.svg);
-            mask-image:url(./../images/icon/material-symbols_home-rounded.svg);
+            -webkit-mask-image:url(./../images/icon/comm/material-symbols_home-rounded.svg);
+            mask-image:url(./../images/icon/comm/material-symbols_home-rounded.svg);
         }
         &.msg::after{
-            -webkit-mask-image:url(./../images/icon/majesticons_chat.svg);
-            mask-image:url(./../images/icon/majesticons_chat.svg);
+            -webkit-mask-image:url(./../images/icon/comm/majesticons_chat.svg);
+            mask-image:url(./../images/icon/comm/majesticons_chat.svg);
         }
         &.myInfo::after{
-            -webkit-mask-image:url(./../images/icon/iconamoon_profile-fill.svg);
-            mask-image:url(./../images/icon/iconamoon_profile-fill.svg);
+            -webkit-mask-image:url(./../images/icon/comm/iconamoon_profile-fill.svg);
+            mask-image:url(./../images/icon/comm/iconamoon_profile-fill.svg);
         }
         span{
             font-size:1rem;
