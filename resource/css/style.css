@@ -58,6 +58,7 @@
   -webkit-box-sizing: border-box;
           box-sizing: border-box;
   font-family: "Pretendard", -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif;
+  letter-spacing: -0.032rem;
 }
 
 html {
@@ -133,6 +134,10 @@ input[type=submit] {
   clip-path: inset(50%); /* 최신 브라우저 */
   white-space: nowrap; /* 줄바꿈 방지 */
   border: 0;
+}
+
+.bold {
+  font-weight: 700 !important;
 }
 
 #mainHeader {
@@ -233,7 +238,9 @@ main .head-title {
   height: 6rem;
   padding: 0 0 2rem;
   font: 400 1.4rem/2rem "Pretendard";
-  letter-spacing: -0.032rem;
+}
+main .head-title p {
+  color: #212121;
 }
 
 footer#btnArea {
@@ -417,13 +424,12 @@ main#mainPage .quick-link a {
   font-weight: 700;
   line-height: 1.2;
   color: #000;
-  letter-spacing: -0.32px;
 }
 main#mainPage .quick-link [class^=col-] {
   width: calc((100% - 1.1rem) / 2);
 }
 main#mainSec {
-  padding: 0 2rem 12rem;
+  padding: 4.8rem 2rem 12rem;
 }
 
 /*타이틀*/
@@ -446,6 +452,58 @@ main#mainSec {
 }
 .box-opt.no-pd .box-tit {
   margin: 0 0 2.4rem;
+}
+
+/*선택내용 노출 섹션*/
+.result-estimate .result-tit {
+  padding: 0.8rem 0;
+  font: 700 2rem/2.1rem "Pretendard";
+}
+.result-estimate .box .head {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+.result-estimate .box .head .tit {
+  padding: 1.6rem 0 0.8rem;
+  font: 400 1.2rem/1.2 "Pretendard";
+  color: #767676;
+}
+.result-estimate .box .head .btn-txt-crrct {
+  display: block;
+  padding: 1.6rem 0 0.8rem;
+  font: 400 1.2rem/1.2 "Pretendard";
+  color: #767676;
+}
+.result-estimate .box .cont dl {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  padding: 1.6rem 0 0.8rem;
+}
+.result-estimate .box .cont dl:last-child {
+  padding-bottom: 2.4rem;
+}
+.result-estimate .box .cont dl dt {
+  display: block;
+  width: 11.2rem;
+  padding-left: 2.4rem;
+  font: 400 1.4rem/1.7rem "Pretendard";
+  color: #272727;
+}
+.result-estimate .box .cont dl dd {
+  padding-right: 2.4rem;
+  font: 400 1.4rem/1.7rem "Pretendard";
+  color: #272727;
+}
+.result-estimate .box + .box {
+  border-top: 1px solid rgba(33, 33, 33, 0.15);
 }
 
 /*옵션 선택 컴포넌트 박스영역*/

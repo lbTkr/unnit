@@ -24,9 +24,7 @@
     height:4.2rem;
     font-size:1.3rem;
 }
-.air-datepicker-cell.-focus-{
-    /* background:var(--adp-cell-background-color-hover) */
-}
+/* .air-datepicker-cell.-focus-{background:var(--adp-cell-background-color-hover)} */
 .air-datepicker-cell.-current-{
     /* color:var(--adp-color-current-date); */
     font-weight:700;
@@ -127,8 +125,8 @@
 .air-datepicker-time--current-ampm{text-transform:uppercase;align-self:flex-end;color:var(--adp-time-day-period-color);margin-left:6px;font-size:11px;margin-bottom:1px}
 .air-datepicker-time--row{display:flex;align-items:center;font-size:11px;height:17px;background:linear-gradient(to right, var(--adp-time-track-color), var(--adp-time-track-color)) left 50%/100% var(--adp-time-track-height) no-repeat}
 .air-datepicker-time--row:first-child{margin-bottom:4px}
-.air-datepicker-time--row input[type=range]{background:none;cursor:pointer;flex:1;height:100%;width:100%;padding:0;margin:0;-webkit-appearance:none}
-.air-datepicker-time--row input[type=range]::-webkit-slider-thumb{-webkit-appearance:none}
+.air-datepicker-time--row input[type=range]{background:none;cursor:pointer;flex:1;height:100%;width:100%;padding:0;margin:0;-webkit-appearance:none;appearance:none}
+.air-datepicker-time--row input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;appearance:none}
 .air-datepicker-time--row input[type=range]::-ms-tooltip{display:none}
 .air-datepicker-time--row input[type=range]:hover::-webkit-slider-thumb{border-color:var(--adp-time-track-color-hover)}
 .air-datepicker-time--row input[type=range]:hover::-moz-range-thumb{border-color:var(--adp-time-track-color-hover)}
@@ -136,13 +134,13 @@
 .air-datepicker-time--row input[type=range]:focus{outline:none}
 .air-datepicker-time--row input[type=range]:focus::-webkit-slider-thumb{
     /* background:var(--adp-cell-background-color-selected); */
-    ;border-color:var(--adp-cell-background-color-selected)}
+    border-color:var(--adp-cell-background-color-selected)}
 .air-datepicker-time--row input[type=range]:focus::-moz-range-thumb{
     /* background:var(--adp-cell-background-color-selected); */
-    ;border-color:var(--adp-cell-background-color-selected)}
+    border-color:var(--adp-cell-background-color-selected)}
 .air-datepicker-time--row input[type=range]:focus::-ms-thumb{
     /* background:var(--adp-cell-background-color-selected); */
-    ;border-color:var(--adp-cell-background-color-selected)}
+    border-color:var(--adp-cell-background-color-selected)}
 .air-datepicker-time--row input[type=range]::-webkit-slider-thumb{box-sizing:border-box;height:12px;width:12px;border-radius:3px;border:1px solid var(--adp-time-track-color);background:#fff;cursor:pointer;-webkit-transition:background var(--adp-transition-duration);transition:background var(--adp-transition-duration)}
 .air-datepicker-time--row input[type=range]::-moz-range-thumb{box-sizing:border-box;height:12px;width:12px;border-radius:3px;border:1px solid var(--adp-time-track-color);background:#fff;cursor:pointer;-moz-transition:background var(--adp-transition-duration);transition:background var(--adp-transition-duration)}
 .air-datepicker-time--row input[type=range]::-ms-thumb{box-sizing:border-box;height:12px;width:12px;border-radius:3px;border:1px solid var(--adp-time-track-color);background:#fff;cursor:pointer;-ms-transition:background var(--adp-transition-duration);transition:background var(--adp-transition-duration)}

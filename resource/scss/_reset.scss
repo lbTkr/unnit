@@ -20,10 +20,13 @@
   padding:0;
   box-sizing:border-box;
   font-family:$base-font;
+  letter-spacing:$base-letter-spacing;
 }
 
 //기본 html, body
-html {font-size:62.5%;}
+html {
+  font-size:62.5%;
+}
 html, body {
   height:100%;
   color:$base-black-00;
@@ -94,4 +97,7 @@ input[type="submit"] {
   clip-path: inset(50%);    /* 최신 브라우저 */
   white-space: nowrap;      /* 줄바꿈 방지 */
   border: 0;
+}
+.bold{
+  font-weight: 700!important;
 }

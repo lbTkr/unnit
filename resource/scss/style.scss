@@ -59,7 +59,6 @@ main{
                 font-weight:700;;
                 line-height:1.2;
                 color:$color-black-00;
-                letter-spacing:-0.32px;
             }
             [class^=col-]{
                 width:calc((100% - 1.1rem)/2);
@@ -72,7 +71,7 @@ main{
     /*서브섹션*/
     &#mainSec{
         // padding:0 $base-padding calc(7.2rem + $base-padding);
-        padding:0 $base-padding calc(7.2rem + $btm-padding);
+        padding:$header-height $base-padding calc(7.2rem + $btm-padding);
     }
     
 }
@@ -96,6 +95,55 @@ main{
         padding:0;
         .box-tit{
             margin:0 0 2.4rem;
+        }
+    }
+}
+/*선택내용 노출 섹션*/
+.result-estimate{
+    .result-tit{
+        padding:0.8rem 0;
+        font:700 2rem/2.1rem "Pretendard";
+    }
+    .box{
+        .head{
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            .tit{
+                padding:1.6rem 0 0.8rem;
+                font:400 1.2rem/1.2 "Pretendard";
+                color:#767676;
+            }
+            .btn-txt-crrct{
+                display:block;
+                padding:1.6rem 0 0.8rem;
+                font:400 1.2rem/1.2 "Pretendard";
+                color:#767676;
+            }
+        }
+        .cont{
+            dl{
+                display:flex;
+                padding:1.6rem 0 0.8rem;
+                &:last-child{
+                    padding-bottom:2.4rem;
+                }
+                dt{
+                    display:block;
+                    width:11.2rem;
+                    padding-left:2.4rem;
+                    font:400 1.4rem/1.7rem "Pretendard";
+                    color:#272727;
+                }
+                dd{
+                    padding-right:2.4rem;
+                    font:400 1.4rem/1.7rem "Pretendard";
+                    color:#272727;
+                }
+            }
+        }
+        &+.box{
+            border-top:1px solid rgba(33,33,33,0.15);
         }
     }
 }
