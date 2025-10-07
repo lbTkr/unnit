@@ -81,8 +81,41 @@
     }
 }
 
+//MAIN===========================================
+main{
+    //상단 고정 안내문구 영역
+    .head-title{
+        padding:0 0 $base-padding;
+        font:400 1.4rem/2rem "Pretendard";
+        letter-spacing:-0.032rem;
+    }
+}
 
 //FOOTER==========================================
+footer{
+    //버튼 영역
+    &#btnArea{
+        position:fixed;
+        bottom:0;
+        left:0;
+        right:0;
+        height:7.2rem;
+        padding:0 $base-padding 2.4rem;
+        .btn-action{
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            width:100%;
+            height:$action-btn-height;
+            background:#212121;
+            border-radius:0.8rem;
+            span{
+                font:700 1.6rem/2.1rem "Pretendard";
+                color:$color-white-fff;
+            }
+        }
+    }
+}
 //하단 유틸메뉴
 #utilMenu{
     display:flex;

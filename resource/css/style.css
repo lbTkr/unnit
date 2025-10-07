@@ -212,6 +212,40 @@ input[type=submit] {
   background: #212121;
 }
 
+main .head-title {
+  padding: 0 0 2rem;
+  font: 400 1.4rem/2rem "Pretendard";
+  letter-spacing: -0.032rem;
+}
+
+footer#btnArea {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 7.2rem;
+  padding: 0 2rem 2.4rem;
+}
+footer#btnArea .btn-action {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  width: 100%;
+  height: 4.8rem;
+  background: #212121;
+  border-radius: 0.8rem;
+}
+footer#btnArea .btn-action span {
+  font: 700 1.6rem/2.1rem "Pretendard";
+  color: #fff;
+}
+
 #utilMenu {
   display: -webkit-box;
   display: -ms-flexbox;
@@ -288,13 +322,16 @@ input[type=submit] {
   color: #000;
 }
 
-#mainPage {
+main {
+  padding: 0 2rem;
+}
+main#mainPage {
   padding: 4.8rem 0 6.4rem;
 }
-#mainPage .main-swiper {
+main#mainPage .main-swiper {
   height: 91.73vw;
 }
-#mainPage .main-swiper .swiper-pagination {
+main#mainPage .main-swiper .swiper-pagination {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
@@ -316,10 +353,10 @@ input[type=submit] {
   border: 1px solid #fff;
   border-radius: 2rem;
 }
-#mainPage .main-swiper .swiper-pagination span {
+main#mainPage .main-swiper .swiper-pagination span {
   color: #fff;
 }
-#mainPage .quick-link {
+main#mainPage .quick-link {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
@@ -330,7 +367,7 @@ input[type=submit] {
   gap: 1.1rem;
   padding: 2rem;
 }
-#mainPage .quick-link .col-3-wrap {
+main#mainPage .quick-link .col-3-wrap {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
@@ -340,21 +377,21 @@ input[type=submit] {
           flex-direction: column;
   gap: 1.1rem;
 }
-#mainPage .quick-link .col-3-wrap .col-3 {
+main#mainPage .quick-link .col-3-wrap .col-3 {
   width: 100%;
   height: calc((100% - 2.2rem) / 3);
   font-size: 1.6rem;
   border: 1px solid rgba(33, 33, 33, 0.15);
   border-radius: 0.8rem;
 }
-#mainPage .quick-link .col-1 {
+main#mainPage .quick-link .col-1 {
   width: calc((100% - 1.1rem) / 2);
   height: 23.6rem;
   font-size: 2rem;
   border: 1px solid rgba(33, 33, 33, 0.15);
   border-radius: 0.8rem;
 }
-#mainPage .quick-link a {
+main#mainPage .quick-link a {
   display: block;
   height: 100%;
   padding: 1.2rem;
@@ -363,6 +400,36 @@ input[type=submit] {
   color: #000;
   letter-spacing: -0.32px;
 }
-#mainPage .quick-link [class^=col-] {
+main#mainPage .quick-link [class^=col-] {
   width: calc((100% - 1.1rem) / 2);
+}
+
+.box-rdo1 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  gap: 1rem;
+}
+.box-rdo1 label {
+  display: block;
+  position: relative;
+  width: calc((100% - 1rem) / 2);
+  height: 9rem;
+  padding: 1rem;
+  background: #fafafa;
+  border-radius: 0.8rem;
+}
+.box-rdo1 label input {
+  display: block;
+  position: absolute;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  right: 0;
+}
+.box-rdo1 label span {
+  font: 500 1.6rem/1.2 "Pretendard";
 }/*# sourceMappingURL=style.css.map */

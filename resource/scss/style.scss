@@ -2,68 +2,101 @@
 @import "reset";
 @import "common";
 
-#mainPage{
-    padding:$header-height 0 6.4rem;
-    .main-swiper{
-        height:91.73vw;
-        .swiper-pagination{
-            display:flex;
-            align-items:center;
-            justify-content:center;
-            gap:0.4rem;
-            position:absolute;
-            z-index:1;
-            right:1.1rem;
-            bottom:1.3rem;
-            width:5rem;
-            height:2.5rem;
-            color:$color-white-fff;
-            background:rgba(33,33,33,0.8);
-            border:1px solid $color-white-fff;
-            border-radius:2rem;
-            span{
+main{
+    padding:0 $base-padding;
+    //메인페이지
+    &#mainPage{
+        padding:$header-height 0 6.4rem;
+        .main-swiper{
+            height:91.73vw;
+            .swiper-pagination{
+                display:flex;
+                align-items:center;
+                justify-content:center;
+                gap:0.4rem;
+                position:absolute;
+                z-index:1;
+                right:1.1rem;
+                bottom:1.3rem;
+                width:5rem;
+                height:2.5rem;
                 color:$color-white-fff;
-            } 
+                background:rgba(33,33,33,0.8);
+                border:1px solid $color-white-fff;
+                border-radius:2rem;
+                span{
+                    color:$color-white-fff;
+                } 
+            }
         }
-    }
-    .quick-link{
-        display:flex;
-        flex-direction:row;
-        gap:1.1rem;
-        padding:$base-padding;
-        .col-3-wrap{
+        .quick-link{
             display:flex;
-            flex-direction:column;
+            flex-direction:row;
             gap:1.1rem;
-            .col-3{
-                width:100%;
-                height:calc((100% - (1.1rem * 2)) / 3);
-                font-size:1.6rem;
+            padding:$base-padding;
+            .col-3-wrap{
+                display:flex;
+                flex-direction:column;
+                gap:1.1rem;
+                .col-3{
+                    width:100%;
+                    height:calc((100% - (1.1rem * 2)) / 3);
+                    font-size:1.6rem;
+                    border:1px solid rgba(33,33,33,0.15);
+                    border-radius:0.8rem;
+                }
+            }
+            .col-1{
+                width:calc((100% - 1.1rem)/2);
+                height:23.6rem;
+                font-size:2rem;
                 border:1px solid rgba(33,33,33,0.15);
                 border-radius:0.8rem;
             }
+            a{
+                display:block;
+                height:100%;
+                padding:1.2rem;
+                font-weight:700;;
+                line-height:1.2;
+                color:$color-black-00;
+                letter-spacing:-0.32px;
+            }
+            [class^=col-]{
+                width:calc((100% - 1.1rem)/2);
+            }
+            // .col-3{
+    
+            // }
         }
-        .col-1{
-            width:calc((100% - 1.1rem)/2);
-            height:23.6rem;
-            font-size:2rem;
-            border:1px solid rgba(33,33,33,0.15);
-            border-radius:0.8rem;
-        }
-        a{
-            display:block;
-            height:100%;
-            padding:1.2rem;
-            font-weight:700;;
-            line-height:1.2;
-            color:$color-black-00;
-            letter-spacing:-0.32px;
-        }
-        [class^=col-]{
-            width:calc((100% - 1.1rem)/2);
-        }
-        // .col-3{
+    }
+}
 
-        // }
+//컴포넌트 디자인==========================================
+//라디오 컴포넌트
+.box-rdo1{
+    display:flex;
+    flex-wrap:wrap;
+    gap:1rem;
+    label{
+        display:block;
+        position:relative;
+        width:calc((100% - 1rem) / 2);
+        height:9rem;
+        padding:1rem;
+        background:#fafafa;
+        border-radius:0.8rem;
+        input{
+            display:block;
+            position:absolute;
+            z-index:1;
+            left:0;
+            top:0;
+            bottom:0;
+            right:0;
+        }
+        span{
+            font:500 1.6rem/1.2 "Pretendard";
+        }
     }
 }
