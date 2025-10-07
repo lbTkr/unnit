@@ -562,7 +562,47 @@ main#mainPage .quick-link [class^=col-] {
   background-color: #212121;
 }
 
-/*라디오 컴포넌트*/
+/*라디오 컴포넌트**************************/
+/*라디오*/
+.cmp-radio label {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  position: relative;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 50%;
+  border: 1px solid #737373;
+}
+.cmp-radio label input {
+  display: block;
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+}
+.cmp-radio label input + span {
+  display: block;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 50%;
+  background: #fff;
+  overflow: hidden;
+  text-indent: -9999rem;
+}
+.cmp-radio label input:checked + span {
+  background: #c7c7c7;
+}
+
+/*라디오 2열*/
 .comp-rdo1 {
   display: -webkit-box;
   display: -ms-flexbox;

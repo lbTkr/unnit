@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>언닛</title>
+    <link rel="stylesheet" href="./../../resource/css/style.css">
+</head>
+<body>
+    <div class="wrap">
+        <!-- sub header -->
+        <header id="subHeader" nowPage="3" totalPage="7">
+            <h1 class="hd-tlt">에어컨 정보를 입력해 주세요.</h1>
+            <button type="button" class="btn-back"><span>이전 페이지로 이동</span></button>
+            <!-- 진행단계 -->
+            <div class="progress">
+                <span class="now"></span>
+            </div>
+        </header>
+
+        <!-- main section -->
+        <main id="mainSec">
+            <!-- 상단 고정 안내문구 영역 -->
+            <div class="head-title">
+                <p>서비스 가격에 영향을 주는 정보입니다.</p>
+            </div>
+
+            <!-- 옵션 선택 -->
+            <section class="box-opt">
+                <p class="box-tit">어디에 사용하나요?</p>
+
+                <div class="set-opt">
+                    <ul>
+                        <li>
+                            <div>가정집</div>
+                            <div class="cmp-radio">
+                                <label>
+                                    <input type="radio" name="usePlace">
+                                    <span>가정집 선택</span>
+                                </label>
+                            </div>
+                        </li>
+                        <li>
+                            <div>사업장</div>
+                            <div class="cmp-radio">
+                                <label>
+                                    <input type="radio" name="usePlace">
+                                    <span>사업장 선택</span>
+                                </label>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+            <!-- // -->
+            <section class="box-opt">
+                <p class="box-tit">3m 이상의 높은 곳에 있나요?</p>
+
+                <div class="set-opt">
+                    <ul>
+                        <li>
+                            <div>예</div>
+                            <div class="cmp-radio">
+                                <label>
+                                    <input type="radio" name="useHeight">
+                                    <span>예 선택</span>
+                                </label>
+                            </div>
+                        </li>
+                        <li>
+                            <div>아니오</div>
+                            <div class="cmp-radio">
+                                <label>
+                                    <input type="radio" name="useHeight">
+                                    <span>아니오 선택</span>
+                                </label>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+            <!-- // -->
+            <section class="box-opt">
+                <p class="box-tit">몇 평형 에어컨인가요?(중복선택 가능)</p>
+
+                <div class="set-opt">
+                    <ul>
+                        <li>
+                            <div>10평 미만</div>
+                            <div class="cmp-chkbox">
+                                <label>
+                                    <input type="checkbox">
+                                    <span>10평 미만 선택</span>
+                                </label>
+                            </div>
+                        </li>
+                        <li>
+                            <div>10 - 20평</div>
+                            <div class="cmp-chkbox">
+                                <label>
+                                    <input type="checkbox">
+                                    <span>10 - 20평 선택</span>
+                                </label>
+                            </div>
+                        </li>
+                        <li>
+                            <div>20 - 30평</div>
+                            <div class="cmp-chkbox">
+                                <label>
+                                    <input type="checkbox">
+                                    <span>20 - 30평 선택</span>
+                                </label>
+                            </div>
+                        </li>
+                        <li>
+                            <div>30평 이상</div>
+                            <div class="cmp-chkbox">
+                                <label>
+                                    <input type="checkbox">
+                                    <span>30평 이상 선택</span>
+                                </label>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+            <!-- // -->
+        </main>
+
+        <footer id="btnArea">
+            <button type="button" class="btn-action">
+                <span>다음</span>
+            </button>
+        </footer>
+    </div>
+
+    <script src="./../../resource/js/header.js"></script>
+    <script></script>
+</body>
+</html>
