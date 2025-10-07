@@ -4,45 +4,41 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>언닛</title>
-    <link rel="stylesheet" href="./../resource/css/style.css">
-    <link rel="stylesheet" href="./../resource/css/util/swiper.css">
+    <link rel="stylesheet" href="./../../resource/css/mypage.css">
 </head>
 <body>
-    <div class="wrap">
+    <div class="wrap-mypage">
         <!-- main page header -->
-        <header id="mainHeader">
-            <h1 class="logo"><a href="#">언닛</a></h1>
-            <a class="btn-noti" href="#"><span>알림</span></a>
+        <header id="myPageHeader">
+            <h1 class="tlt">내 정보</h1>
+            <a class="btn-setting" href="#"><span class="hide">설정페이지</span></a>
         </header>
-        <main id="mainPage">
-            <!-- swiper slide -->
-            <div class="swiper main-swiper">
-                <div class="swiper-wrapper">
-                    <div class="swiper-slide">
-                        <img src="./../resource/images/thumb/sample-slide.png" alt="">
-                    </div>
-                    <div class="swiper-slide">
-                        <img src="./../resource/images/thumb/sample-slide.png" alt="">
-                    </div>
-                    <div class="swiper-slide">
-                        <img src="./../resource/images/thumb/sample-slide.png" alt="">
-                    </div>
-                    <div class="swiper-slide">
-                        <img src="./../resource/images/thumb/sample-slide.png" alt="">
-                    </div>
-                </div>
-                <div class="swiper-pagination pagination"></div>
+
+        <main id="myPage">
+            <div class="box-myInfo">
+                <p class="name"><span>김언닛</span>&nbsp;고객님</p>
+                <p class="account kakao">kimunnit@kakao.com</p>
             </div>
 
-            <!-- quick-link -->
-            <section class="quick-link">
-                <div class="col-3-wrap">
-                    <div class="col-3"><a href="#">언닛<br>더 알아보기</a></div>
-                    <div class="col-3"><a href="#">친구 초대하기</a></div>
-                    <div class="col-3"><a href="#">희망 서비스<br>요청하기</a></div>
-                </div>
-                <div class="col-1"><a href="#">서비스<br>문의하기</a></div>
-            </section>
+            <!-- 주소관리, 이용내역 -->
+            <div class="ico-btn-box">
+                <a href="#" class="btn-addr">
+                    <span>주소 관리</span>
+                </a>
+                <a href="#" class="btn-history">
+                    <span>이용 내역</span>
+                </a>
+            </div>
+
+            <!-- 메뉴리스트 -->
+            <ul class="menu-list">
+                <li><a href="#">공지사항</a></li>
+                <li><a href="#">1:1 문의</a></li>
+                <li><a href="#">로그아웃</a></li>
+                <li><a href="#">회원 탈퇴</a></li>
+                <li><a href="#">개인정보 처리방침</a></li>
+                <li><a href="#">이용약관</a></li>
+            </ul>
         </main>
 
         <!-- 하단 유틸메뉴 -->
@@ -52,19 +48,5 @@
             <button type="button" class="myInfo"><span>내 정보</span></button>
         </nav>
     </div>
-
-    <!--script----------------------------------------------------->
-    <script src="./../resource/js/util/swiper-bundle.min.js"></script>
-    <script>
-    let swiper = new Swiper('.main-swiper', {
-        loop: true,
-        effect: 'slide',
-        slidesPerView: 1,
-        pagination:{
-            el: '.swiper-pagination',
-            type: 'fraction',
-        }
-    });
-    </script>
 </body>
 </html>
