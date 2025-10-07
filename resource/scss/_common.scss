@@ -85,6 +85,7 @@
 main{
     //상단 고정 안내문구 영역
     .head-title{
+        height:6rem;
         padding:0 0 $base-padding;
         font:400 1.4rem/2rem "Pretendard";
         letter-spacing:-0.032rem;

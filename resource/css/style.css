@@ -1,3 +1,4 @@
+@charset "UTF-8";
 /* ==========================================================================
    Var
    ========================================================================== */
@@ -121,6 +122,19 @@ input[type=submit] {
   cursor: pointer;
 }
 
+.hide {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0); /* 구형 브라우저 대응 */
+  clip-path: inset(50%); /* 최신 브라우저 */
+  white-space: nowrap; /* 줄바꿈 방지 */
+  border: 0;
+}
+
 #mainHeader {
   display: -webkit-box;
   display: -ms-flexbox;
@@ -213,6 +227,7 @@ input[type=submit] {
 }
 
 main .head-title {
+  height: 6rem;
   padding: 0 0 2rem;
   font: 400 1.4rem/2rem "Pretendard";
   letter-spacing: -0.032rem;
@@ -324,6 +339,7 @@ footer#btnArea .btn-action span {
 
 main {
   padding: 0 2rem;
+  /*메인페이지*/
 }
 main#mainPage {
   padding: 4.8rem 0 6.4rem;
@@ -404,24 +420,123 @@ main#mainPage .quick-link [class^=col-] {
   width: calc((100% - 1.1rem) / 2);
 }
 
-.box-rdo1 {
+/*타이틀*/
+.box-opt {
+  padding: 0 1.8rem;
+}
+.box-opt .box-tit {
+  margin: 0 0 2.4rem -1.8rem;
+  font: 600 1.5rem/1.2 "Pretendard";
+  color: #000;
+}
+.box-opt + .box-opt {
+  margin-top: 5.6rem;
+}
+
+/*옵션 선택 컴포넌트 박스영역*/
+.set-opt ul {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
-  -ms-flex-wrap: wrap;
-      flex-wrap: wrap;
-  gap: 1rem;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 2rem;
 }
-.box-rdo1 label {
+.set-opt ul li {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+.set-opt ul li div:first-of-type {
+  font: 400 1.8rem/1.2 "Pretendard";
+}
+
+/*수량선택 컴포넌트*/
+.cmp-sel-opt {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  position: relative;
+  width: 10rem;
+}
+.cmp-sel-opt .num {
+  font: 700 2rem/1.2 "Pretendard";
+}
+.cmp-sel-opt button {
+  display: block;
+  position: absolute;
+  top: 0;
+  width: 2.4rem;
+  height: 2.4rem;
+  background: #fff;
+  border: 1px solid rgba(33, 33, 33, 0.15);
+  border-radius: 0.4rem;
+}
+.cmp-sel-opt button span {
   display: block;
   position: relative;
-  width: calc((100% - 1rem) / 2);
-  height: 9rem;
-  padding: 1rem;
-  background: #fafafa;
-  border-radius: 0.8rem;
+  width: 100%;
+  height: 100%;
 }
-.box-rdo1 label input {
+.cmp-sel-opt button::before {
+  content: "";
+  display: block;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 1.2rem;
+  height: 0.2rem;
+  margin-left: -0.6rem;
+  margin-top: -0.1rem;
+}
+.cmp-sel-opt button.min {
+  left: 0;
+}
+.cmp-sel-opt button.min::before {
+  background: #cdcdcd;
+}
+.cmp-sel-opt button.add {
+  right: 0;
+}
+.cmp-sel-opt button.add::before {
+  background: #666;
+}
+.cmp-sel-opt button.add::after {
+  content: "";
+  display: block;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 0.2rem;
+  height: 1.2rem;
+  margin-top: -0.6rem;
+  margin-left: -0.1rem;
+  background: #666;
+}
+
+/*체크박스*/
+.cmp-chkbox {
+  position: relative;
+  width: 2.4rem;
+  height: 2.4rem;
+  border: 1px solid rgba(33, 33, 33, 0.15);
+  border-radius: 0.4rem;
+}
+.cmp-chkbox label input {
   display: block;
   position: absolute;
   z-index: 1;
@@ -430,6 +545,56 @@ main#mainPage .quick-link [class^=col-] {
   bottom: 0;
   right: 0;
 }
-.box-rdo1 label span {
+.cmp-chkbox label input + span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  -webkit-mask-image: url(./../images/icon/ico_check.svg);
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-image: url(./../images/icon/ico_check.svg);
+  mask-repeat: no-repeat;
+  mask-position: center;
+  background-color: #cdcdcd;
+  color: transparent;
+}
+.cmp-chkbox label input:checked + span {
+  background-color: #212121;
+}
+
+/*라디오 컴포넌트*/
+.comp-rdo1 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  gap: 1rem;
+}
+.comp-rdo1 label {
+  display: block;
+  position: relative;
+  width: calc((100% - 1rem) / 2);
+}
+.comp-rdo1 label input {
+  display: block;
+  position: absolute;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  right: 0;
+}
+.comp-rdo1 label input + span {
+  display: block;
+  width: 100%;
+  height: 9rem;
+  padding: 1rem;
+  background: #fafafa;
+  border-radius: 0.8rem;
   font: 500 1.6rem/1.2 "Pretendard";
+}
+.comp-rdo1 label input:checked + span {
+  color: #fff;
+  background: #212121;
 }/*# sourceMappingURL=style.css.map */

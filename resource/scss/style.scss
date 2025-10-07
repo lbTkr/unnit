@@ -4,7 +4,7 @@
 
 main{
     padding:0 $base-padding;
-    //메인페이지
+    /*메인페이지*/
     &#mainPage{
         padding:$header-height 0 6.4rem;
         .main-swiper{
@@ -73,19 +73,107 @@ main{
 }
 
 //컴포넌트 디자인==========================================
-//라디오 컴포넌트
-.box-rdo1{
+/*타이틀*/
+.box-opt{
+    padding:0 1.8rem;
+    .box-tit{
+        margin:0 0 2.4rem -1.8rem;
+        font:600 1.5rem/1.2 "Pretendard";
+        color:$color-black-00;
+    }
+    &+.box-opt{
+        margin-top:5.6rem;
+    }
+}
+
+
+/*옵션 선택 컴포넌트 박스영역*/
+.set-opt{
+    ul{
+        display:flex;
+        flex-direction:column;
+        gap:2rem;
+        li{
+            display:flex;
+            align-items:center;
+            justify-content:space-between;
+            div:first-of-type{
+                font:400 1.8rem/1.2 "Pretendard";
+            }
+        }
+    }
+}
+
+/*수량선택 컴포넌트*/
+.cmp-sel-opt{
     display:flex;
-    flex-wrap:wrap;
-    gap:1rem;
-    label{
+    align-items:center;
+    justify-content:center;
+    position:relative;
+    width:10rem;
+    .num{
+        font:700 2rem/1.2 "Pretendard";
+    }
+    button{
         display:block;
-        position:relative;
-        width:calc((100% - 1rem) / 2);
-        height:9rem;
-        padding:1rem;
-        background:#fafafa;
-        border-radius:0.8rem;
+        position:absolute;
+        top:0;
+        width:2.4rem;
+        height:2.4rem;
+        background:$bg-white-fff;
+        border:1px solid rgba(33,33,33,0.15);
+        border-radius:0.4rem;
+        span{
+            display:block;
+            position:relative;
+            width:100%;
+            height:100%;
+        }
+        &::before{
+            content:'';
+            display:block;
+            position:absolute;
+            left:50%;
+            top:50%;
+            width:1.2rem;
+            height:0.2rem;
+            margin-left:-0.6rem;
+            margin-top:-0.1rem;
+        }
+        &.min{
+            left:0;
+            &::before{
+                background:#cdcdcd;
+            }
+        }
+        &.add{
+            right:0;
+            &::before{
+                background:#666;
+            }
+            &::after{
+                content:'';
+                display:block;
+                position:absolute;
+                left:50%;
+                top:50%;
+                width:0.2rem;
+                height:1.2rem;
+                margin-top:-0.6rem;
+                margin-left:-0.1rem;
+                background:#666;
+            }
+        }
+    }
+}
+/*체크박스*/
+.cmp-chkbox{
+    position:relative;
+    width:2.4rem;
+    height:2.4rem;
+    border:1px solid rgba(33,33,33,0.15);
+    border-radius:0.4rem;
+    label{
         input{
             display:block;
             position:absolute;
@@ -94,9 +182,57 @@ main{
             top:0;
             bottom:0;
             right:0;
+            &+span{
+                display:block;
+                width:100%;
+                height:100%;
+                -webkit-mask-image:url(./../images/icon/ico_check.svg);
+                -webkit-mask-repeat:no-repeat;
+                -webkit-mask-position:center;
+                mask-image:url(./../images/icon/ico_check.svg);
+                mask-repeat:no-repeat;
+                mask-position:center;
+                background-color:#cdcdcd;
+                color:transparent;
+            }
+            &:checked+span{
+                background-color:#212121;
+            }
         }
-        span{
-            font:500 1.6rem/1.2 "Pretendard";
+    }
+}
+
+/*라디오 컴포넌트*/
+.comp-rdo1{
+    display:flex;
+    flex-wrap:wrap;
+    gap:1rem;
+    label{
+        display:block;
+        position:relative;
+        width:calc((100% - 1rem) / 2);
+        input{
+            display:block;
+            position:absolute;
+            z-index:1;
+            left:0;
+            top:0;
+            bottom:0;
+            right:0;
+            &+span{
+                display:block;
+                width:100%;
+                height:9rem;
+                padding:1rem;
+                background:#fafafa;
+                border-radius:0.8rem;
+                font:500 1.6rem/1.2 "Pretendard";
+            }
+            &:checked+span{
+                color:$color-white-fff;
+                background:#212121;
+
+            }
         }
     }
 }
