@@ -389,6 +389,11 @@ footer#btnArea .btn-action:disabled {
   padding: 0 2rem;
   background: #fff;
 }
+#chatHeader.comm {
+  -webkit-box-pack: start;
+      -ms-flex-pack: start;
+          justify-content: flex-start;
+}
 #chatHeader .business-name {
   display: Block;
   font: 600 2rem/2.1rem "Pretendard";
@@ -709,4 +714,66 @@ footer#btnArea .btn-action:disabled {
   margin-left: 0.7rem;
   background: url(./../images/icon/chat/ico_chat_send.svg) no-repeat center;
   background-size: 3.6rem;
+}
+
+#chatPage {
+  padding: 4.8rem 2rem 8.4rem;
+}
+#chatPage .chat-list {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
+#chatPage .chat-list li {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin: 1.2rem 0;
+}
+#chatPage .chat-list li .pic {
+  -webkit-box-flex: 0;
+      -ms-flex: none;
+          flex: none;
+  width: 4.8rem;
+  height: 4.8rem;
+  margin-right: 1.2rem;
+  background-color: #d9d9d9;
+  border: 1px solid rgba(33, 33, 33, 0.15);
+  border-radius: 1.6rem;
+}
+#chatPage .chat-list li .text {
+  width: calc(100% - 6rem - 6rem);
+}
+#chatPage .chat-list li .text .name {
+  margin-bottom: 0.3rem;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #212121;
+  line-height: 2.1rem;
+}
+#chatPage .chat-list li .text .chat {
+  display: block;
+  font-size: 1.3rem;
+  color: #737373;
+  line-height: 1.6rem;
+  width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+#chatPage .chat-list li .date {
+  -webkit-box-flex: 0;
+      -ms-flex: none;
+          flex: none;
+  margin-left: 1.2rem;
+  font-size: 1.2rem;
+  color: #737373;
+  line-height: 1.4rem;
 }/*# sourceMappingURL=chat.css.map */
