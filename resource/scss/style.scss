@@ -2,6 +2,33 @@
 @import "reset";
 @import "common";
 
+.loading-logo{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    flex-direction:column;
+    width:100vw;
+    width:100dvw;
+    height:100vh;
+    height:100dvh;
+    margin-top:-4rem;
+    .text{
+        width:100%;
+        padding:2rem;
+        font:400 2.4rem/1 "Pretenadrd";
+        letter-spacing:2.5rem;
+        text-align:center;
+        text-indent:2.5rem;
+    }
+    .thumb{
+        width:26.3rem;
+        margin-left:-1.2rem;
+        img{
+            width:100%;
+        }
+    }
+
+}
 main{
     /*메인페이지*/
     &#mainPage{

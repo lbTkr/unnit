@@ -127,6 +127,13 @@ i, address {
   font-style: normal;
 }
 
+:root {
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --header-h: 4.8rem;
+  --top-h: 4.8rem;
+  --enter-h: 9.2rem;
+}
+
 .hide {
   position: absolute !important;
   width: 1px;
@@ -238,6 +245,10 @@ i, address {
   background: #212121;
 }
 
+main {
+  height: 100vh;
+  height: 100dvh;
+}
 main .head-title {
   height: 6rem;
   padding: 0 0 2rem;
@@ -273,6 +284,9 @@ footer#btnArea .btn-action {
 footer#btnArea .btn-action span {
   font: 700 1.6rem/2.1rem "Pretendard";
   color: #fff;
+}
+footer#btnArea .btn-action:disabled {
+  background: #aaa;
 }
 
 #utilMenu {
@@ -349,6 +363,42 @@ footer#btnArea .btn-action span {
 }
 #utilMenu button.on span {
   color: #000;
+}
+
+.loading-logo {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  width: 100vw;
+  width: 100dvw;
+  height: 100vh;
+  height: 100dvh;
+  margin-top: -4rem;
+}
+.loading-logo .text {
+  width: 100%;
+  padding: 2rem;
+  font: 400 2.4rem/1 "Pretenadrd";
+  letter-spacing: 2.5rem;
+  text-align: center;
+  text-indent: 2.5rem;
+}
+.loading-logo .thumb {
+  width: 26.3rem;
+  margin-left: -1.2rem;
+}
+.loading-logo .thumb img {
+  width: 100%;
 }
 
 main {
