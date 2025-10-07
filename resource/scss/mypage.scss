@@ -16,6 +16,20 @@
     z-index:100;
     height:$header-height;
     padding:0 2rem;
+    &[contain="back"]{
+        .tlt{
+            margin-left:2.4rem;
+        }
+        .btn-back{
+            display:block;
+            position:absolute;
+            left:2rem;
+            width:2.4rem;
+            height:2.4rem;
+            background:url(./../images/icon/comm/ico_arrow_left.svg) center no-repeat;
+            overflow:hidden;
+        }
+    }
     .tlt{
         font:700 2rem/2.1rem "Pretendard";
         color:#212121;
@@ -29,6 +43,18 @@
 }
 #myPage{
     padding:$header-height 0 calc(2rem + 6.4rem);
+    .head-title2{
+        display:flex;
+        flex-direction:column;
+        padding:0 2rem 1.2rem;
+        .text{
+            margin-bottom:0.3rem;
+            font:600 1.6rem/1.2 "Pretendard";
+        }
+        .sub{
+            font:400 1.4rem/1.2 "Pretendard";
+        }
+    }
     .box-myInfo{
         display:flex;
         flex-direction:column;
@@ -112,6 +138,86 @@
                 padding:2rem;
                 font:400 1.6rem/2.1rem "Pretendard";
                 color:#212121;
+            }
+        }
+    }
+    
+    //주소관리 내역
+    .address-manage{
+        align-items:center;
+        justify-content:start;
+    }
+    .addr-list{
+        width:100%;
+        &:not(:has(*)){
+            height:100%;
+            &::before{
+                content:'아직 등록된 주소가 없어요.\A지금 바로 언닛에서 문의해보세요.';
+                white-space:pre-line;
+                display:inline-block;
+                width:100%;
+                margin-top:18.8rem;
+                margin-top:32vh;
+                padding:2rem;
+                font:400 1.6rem/2.1rem "Pretendard";
+                color:#212121;
+                text-align:center;
+            }
+        }
+        ul{
+            li{
+                display:flex;
+                align-items:center;
+                padding:2rem 2rem 1.2rem;
+                border-bottom:1px  solid rgba(33,33,33,0.15);
+                &::before{
+                    content:'';
+                    display:block;
+                    width:2rem;
+                    height:2rem;
+                    margin-right:1.2rem;
+                    background:url(./../images/icon/comm/ico_location_filled.svg) no-repeat center;
+                    background-size:2rem;
+                }
+                .text{
+                    display:flex;
+                    flex-direction:column;
+                    .name{
+                        margin-bottom:0.2rem;
+                        font:600 1.8rem/2.1rem "Pretendard";
+                        color:#212121;
+                    }
+                    .addr{
+                        margin-bottom:0.2rem;
+                        font:400 1.3rem/2.1rem "Pretendard";
+                        color:#737373;
+                    }
+                    .btn-wrap{
+                        margin-left:-0.8rem;
+                        button{
+                            position:relative;
+                            span{
+                                padding:0.8rem;
+                                font:400 1.3rem/2.1rem "Pretendard";
+                                color:#737373;
+                            }
+                            &+button{
+                                margin-left:1px;
+                                &::before{
+                                    content:'';
+                                    display:block;
+                                    position:absolute;
+                                    left:-1px;
+                                    top:50%;
+                                    width:1px;
+                                    height:0.8rem;
+                                    margin-top:-0.4rem;
+                                    background:#737373;
+                                }
+                            }
+                        }
+                    }
+                }
             }
         }
     }

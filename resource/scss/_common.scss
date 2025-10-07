@@ -86,6 +86,8 @@
 
 //MAIN===========================================
 main{
+    height:100vh;
+    height:100dvh;
     //상단 고정 안내문구 영역
     .head-title{
         height:6rem;
@@ -118,6 +120,9 @@ footer{
             span{
                 font:700 1.6rem/2.1rem "Pretendard";
                 color:$color-white-fff;
+            }
+            &:disabled{
+                background:#aaa;
             }
         }
     }
