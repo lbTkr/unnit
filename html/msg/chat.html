@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>언닛</title>
+    <!-- <link rel="stylesheet" href="./../../resource/css/style.css"> -->
+    <link rel="stylesheet" href="./../../resource/css/chat.css">
+</head>
+<body>
+    <div class="wrap-chat">
+        <!-- chat header -->
+        <header id="chatHeader">
+            <h1 class="business-name">청하홈케어</h1>
+            <button type="button" class="btn-menu"><span class="hide">메뉴</span></button>
+        </header>
+
+        <!-- main section -->
+        <main id="chatArea">
+            <div class="top">
+                <ul>
+                    <li><button type="button" class="intro"><span>소개</span></button></li>
+                    <li><button type="button" class="announce"><span>공지</span></button></li>
+                    <li><button type="button" class="alert"><span>소식받기</span></button></li>
+                </ul>
+            </div>
+
+            <!-- [start]채팅내용이 들어가는 영역 -->
+            <section id="chatBox">
+                <p class="date">2025년 8월 20일</p>
+                <div class="chat estimate right">
+                    다음과 같은 내용으로 의뢰했어요.
+
+                    <!-- 견적 상세내용 -->
+                    <div class="detail-estimate">
+                        <dl>
+                            <dt>선택 지역</dt>
+                            <dd class="bold">서울 응암동</dd>
+                        </dl>
+                        <dl>
+                            <dt>희망 날짜</dt>
+                            <dd class="bold">25.08.29</dd>
+                            <!-- // -->
+                            <dt>희망 시간</dt>
+                            <dd class="bold">08:00 ~ 12:00</dd>
+                        </dl>
+                        <dl>
+                            <dt>에어컨 종류</dt>
+                            <dd>벽걸이, 1대</dd>
+                            <!-- // -->
+                            <dt>브랜드</dt>
+                            <dd>삼성, LG</dd>
+                            <!-- // -->
+                            <dt>사용처</dt>
+                            <dd>가정용</dd>
+                            <!-- // -->
+                            <dt>높이</dt>
+                            <dd>2m 이상</dd>
+                            <!-- // -->
+                            <dt>평형</dt>
+                            <dd>30평형</dd>
+                        </dl>
+                    </div>
+
+                    <p class="time">오후 6:08</p>
+                </div>
+            </section>
+            <!-- [end]채팅내용이 들어가는 영역 -->
+
+
+            <section id="enterMsg">
+                <button type="button" id="sendMore"><span class="hide">추가메뉴</span></button>
+                <div class="box-input">
+                    <textarea class="autogrow" placeholder="메시지를 입력하세요."></textarea>
+                    <button type="button" class="btn-emoji"><span class="hide">이모티콘</span></button>
+                </div>
+                <button type="button" id="btnSend"><span class="hide">전송</span></button>
+            </section>
+        </main>
+    </div>
+
+    <!-- <script src="./../../resource/js/header.js"></script> -->
+    <script>
+    // 고정 요소들의 "실제 높이"를 CSS 변수에 반영
+    (function () {
+        const root = document.documentElement;
+        const $header = document.getElementById('chatHeader');
+        const $top = document.querySelector('#chatArea .top');
+        const $enter = document.getElementById('enterMsg');
+
+        const setVar = (name, px) => root.style.setProperty(name, px + 'px');
+
+        const obs = new ResizeObserver(() => {
+        if ($header) setVar('--header-h', $header.offsetHeight || 0);
+        if ($top)    setVar('--top-h',    $top.offsetHeight    || 0);
+        if ($enter)  setVar('--enter-h',  $enter.offsetHeight  || 0);
+        });
+
+        [$header, $top, $enter].forEach(el => el && obs.observe(el));
+
+        // textarea 자동 높이 폴백 (Firefox/Safari 등)
+        document.addEventListener('input', e => {
+        if (!(e.target instanceof HTMLTextAreaElement)) return;
+        if (!e.target.classList.contains('autogrow')) return;
+        e.target.style.height = 'auto';
+        e.target.style.height = e.target.scrollHeight + 'px';
+        });
+    })();
+    </script>
+</body>
+</html>

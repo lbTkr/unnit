@@ -1,3 +1,262 @@
-#chat{
-    display:block;
+@import "variables";
+@import "reset";
+@import "common";
+
+.chat-wrap{
+    min-height:100dvh;
+    background:#fff;
+}
+//채팅 헤더
+#chatHeader{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:fixed;
+    z-index:100;
+    left:0;
+    right:0;
+    top:0;
+    height:4.8rem;
+    padding:0 2rem;
+    background:$bg-white-fff;
+    .business-name{
+        display:Block;
+        font:600 2rem/2.1rem "Pretendard";
+        color:#212121;
+    }
+    .btn-menu{
+        position:absolute;
+        right:2rem;
+        width:2.4rem;
+        height:4.8rem;
+        background:url(./../images/icon/chat/ico_ham_menu.svg) no-repeat center;
+        background-size:2.4rem;
+    }
+}
+//채팅 영역
+#chatArea{
+    display:grid;
+    grid-template-rows:1fr auto;
+    flex-direction:column;
+    // height:calc(100vh - (4.8rem * 2));
+    min-height:100vh;
+    min-height:100dvh;/*모바일 UI 변동 대응*/
+    padding-top:calc($header-height * 2);
+    .top{
+        display:block;
+        position:fixed;
+        z-index:30;
+        top:var(--header-h);
+        left:0;
+        right:0;
+        padding:0.5rem 2rem 1.6rem;
+        background:$bg-white-fff;
+        border-bottom:1px solid rgba(33,33,33,0.15);
+        >ul{
+            display:flex;
+            align-items:center;
+            justify-content:flex-start;
+            gap:0.8rem;
+            li{
+                button{
+                    display:flex;
+                    align-items:center;
+                    justify-content:center;
+                    padding:0.4rem 0.8rem;
+                    border:1px solid rgba(33,33,33,0.15);
+                    border-radius:0.4rem;
+                    &::before{
+                        content:'';
+                        display:block;
+                        position:relative;
+                        width:1.2rem;
+                        height:1.2rem;
+                        margin-right:0.4rem;
+                        background-position:center;
+                        background-repeat:no-repeat;
+                        background-size:1.2rem;
+                    }
+                    &.intro::before{
+                        background-image:url(./../images/icon/chat/ico_profile_line.svg);
+                    }
+                    &.announce::before{
+                        background-image:url(./../images/icon/chat/ico_sound_on.svg);
+                    }
+                    &.alert::before{
+                        background-image:url(./../images/icon/chat/ico_alert.svg);
+                    }
+                    span{
+                        font:400 1.3rem/1.6rem "Pretenadrd";
+                        color:#000;
+                    }
+                }
+            }
+        }
+    }
+
+    //채팅내용이 들어가는 영역
+    #chatBox{
+        display:flex;
+        align-items:center;
+        flex-direction:column;
+        padding:0 2rem calc(var(--enter-h) + 2rem);
+        .date{
+            margin:2.4rem 0;
+            font:400 1.3rem/1.6rem "Pretenadrd";
+            color:#212121;
+        }
+        .chat{
+            position:relative;
+            max-width:70%;            
+            padding:1.6rem;
+            font:400 1.4rem/1.7rem "Pretendard";
+            background:#fafafa;
+            .time{
+                position:absolute;
+                bottom:0;
+                font:400 1.1rem/1.3rem "Pretenadrd";
+                color:#737373;
+            }
+            &.left{
+                margin-right:auto;
+                border-radius:1.6rem 1.6rem 1.6rem 0;
+                .time{
+                    right:0;
+                    transform:translateX(calc(100% + 0.8rem));
+                }
+            }
+            &.right{
+                margin-left:auto;
+                border-radius:1.6rem 1.6rem 0 1.6rem;
+                .time{
+                    left:0;
+                    transform:translateX(calc(-100% - 0.8rem));
+                }
+            }
+            .detail-estimate{
+                margin-top:2.4rem;
+                dl{
+                    display:flex;
+                    flex-wrap:wrap;
+                    dt{
+                        width:9rem;
+                        margin-bottom:auto;
+                        font:400 1.4rem/1.7rem "Pretenadrd";
+                        color:#737373;
+                    }
+                    dd{
+                        width:calc(100% - 9rem);
+                        margin-bottom:0.8rem;
+                        font:400 1.4rem/1.7rem "Pretenadrd";
+                        color:#212121;
+                    }
+                    &+dl{
+                        margin-top:2rem;
+                    }
+                }
+            }
+            &+.chat{
+                margin-top:2.4rem;
+            }
+        }
+    }
+}
+
+//채팅 입력 영역
+#enterMsg{
+    // display:flex;
+    display:grid;
+    grid-template-columns:auto 1fr auto;
+    gap:0.8rem;
+    align-items:flex-end;
+    position:fixed;
+    bottom:0;
+    left:0;
+    right:0;
+    // width:100%;
+    min-height:7.2rem;
+    margin-top:auto;
+    // padding:2rem 2rem 3.6rem;
+    padding:0.8rem 1.2rem max(0.8rem, var(--safe-b));
+    background:$bg-white-fff;
+    //[+]버튼
+    #sendMore{
+        display:block;
+        position:relative;
+        width:3.6rem;
+        height:3.6rem;
+        margin-right:0.7rem;
+        background:#aeaeae;
+        border-radius:50%;
+        &::before{
+            content:'';
+            display:block;
+            position:absolute;
+            left:50%;
+            top:50%;
+            width:0.2rem;
+            height:1.4rem;
+            margin-left:-0.1rem;
+            margin-top:-0.7rem;
+            background:#000;
+        }
+        &::after{
+            content:'';
+            display:block;
+            position:absolute;
+            left:50%;
+            top:50%;
+            width:1.4rem;
+            height:0.2rem;
+            margin-left:-0.7rem;
+            margin-top:-0.1rem;
+            background:#000;
+            transform:translate(-50% -50%);
+        }
+    }
+    .box-input{
+        display:grid;
+        grid-template-columns:1fr auto;
+        align-items:center;
+        gap:0.6rem;
+
+        // width:calc(100% - ((3.6rem + 0.7rem) * 2));
+        width:100%;
+        min-height:3.6rem;
+        padding-left:1rem;
+        border-radius:999rem;
+        border-radius:3rem;
+        background:#fafafa;
+        textarea{
+            width:calc(100% - (3.6rem + 0.5rem));
+            min-height:1.8rem;
+            field-sizing:content;
+            max-height:calc(1.8rem * 3);
+            padding-right:0.5rem;
+            font:400 1.5rem/1.8rem "Pretenadrd";
+            color:#212121;
+            // overflow:auto;
+            
+            @supports (field-sizing: content) {
+                field-sizing: content;
+                overflow: hidden; resize: none;
+            }
+        }
+        .btn-emoji{
+            display:block;
+            width:3.6rem;
+            height:3.6rem;
+            background:url(./../images/icon/chat/ico_emoji.svg) no-repeat center;
+            background-size:2.4rem;
+        }
+    }
+    //전송버튼
+    #btnSend{
+        display:block;
+        width:3.6rem;
+        height:3.6rem;
+        margin-left:0.7rem;
+        background:url(./../images/icon/chat/ico_chat_send.svg) no-repeat center;
+        background-size:3.6rem;
+    }
 }
