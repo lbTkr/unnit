@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>언닛</title>
+    <link rel="stylesheet" href="./../resource/css/style.css">
+    <link rel="stylesheet" href="./../resource/css/util/swiper.css">
+</head>
+<body>
+    <div class="wrap">
+        <!-- main page header -->
+        <header id="mainHeader">
+            <h1 class="logo"><a href="#">언닛</a></h1>
+            <a class="btn-noti" href="#"><span>알림</span></a>
+        </header>
+        <main id="mainPage">
+            <!-- swiper slide -->
+            <div class="swiper main-swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img src="./../resource/images/thumb/sample-slide.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="./../resource/images/thumb/sample-slide.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="./../resource/images/thumb/sample-slide.png" alt="">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="./../resource/images/thumb/sample-slide.png" alt="">
+                    </div>
+                </div>
+                <div class="swiper-pagination pagination"></div>
+            </div>
+
+            <!-- quick-link -->
+            <section class="quick-link">
+                <div class="col-3-wrap">
+                    <div class="col-3"><a href="#">언닛<br>더 알아보기</a></div>
+                    <div class="col-3"><a href="#">친구 초대하기</a></div>
+                    <div class="col-3"><a href="#">희망 서비스<br>요청하기</a></div>
+                </div>
+                <div class="col-1"><a href="#">서비스<br>문의하기</a></div>
+            </section>
+        </main>
+
+        <!-- 하단 유틸메뉴 -->
+        <nav id="utilMenu">
+            <button type="button" class="home on"><span>홈</span></button>
+            <button type="button" class="msg"><span>메시지</span></button>
+            <button type="button" class="myInfo"><span>내 정보</span></button>
+        </nav>
+    </div>
+
+    <!--script----------------------------------------------------->
+    <script src="./../resource/js/util/swiper-bundle.min.js"></script>
+    <script>
+    let swiper = new Swiper('.main-swiper', {
+        loop: true,
+        effect: 'slide',
+        slidesPerView: 1,
+        pagination:{
+            el: '.swiper-pagination',
+            type: 'fraction',
+        }
+    });
+    </script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+@import "variables";
+@import "reset";
+@import "common";
+
+.wrap-mypage{
+
+}
+#myPageHeader{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    position:fixed;
+    left:0;
+    top:0;
+    right:0;
+    z-index:100;
+    height:$header-height;
+    padding:0 2rem;
+    .tlt{
+        font:700 2rem/2.1rem "Pretendard";
+        color:#212121;
+    }
+    .btn-setting{
+        display:block;
+        width:2.4rem;
+        height:2.4rem;
+        background:url(./../images/icon/mypage/ico_settings.svg) no-repeat center;
+    }
+}
+#myPage{
+    padding:$header-height 0 calc(2rem + 6.4rem);
+    .box-myInfo{
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        justify-content:center;
+        width:100%;
+        padding:2.4rem 2rem 3.2rem;
+        .name{
+            margin-bottom:0.2rem;
+            font:700 1.8rem/2.1rem "Pretendard";
+        }
+        .account{
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            height:2.1rem;
+            font:400 1.2rem/2.1rem "Pretendard";
+            color:#868686;
+            &::before{
+                content:'';
+                display:block;
+                width:1.6rem;
+                height:1.6rem;
+                margin-right:0.25rem;
+                background-size:1.6rem;
+                background-position:center;
+                background-repeat:no-repeat;
+            }
+            &.kakao::before{
+                background-image:url(./../images/icon/mypage/ico_kakao_account.svg);
+            }
+        }
+    }
+
+    //주소관리, 이용내역
+    .ico-btn-box{
+        display:flex;
+        align-items:center;
+        justify-content:center;
+        height:9rem;
+        padding:0 2rem;
+        border:1px solid rgba(33,33,33,0.15);
+        border-width:1px 0;
+        a{
+            display:flex;
+            flex-direction:column;
+            align-items:center;
+            justify-content:center;
+            width:50%;
+            height:100%;
+            padding:1.6rem 0;
+            span{
+                font:700 1.4rem/2.1rem "Pretendard";
+            }
+            &::before{
+                content:'';
+                display:block;
+                width:2.8rem;
+                height:2.8rem;
+                margin-bottom:0.8rem;
+                background-position:center;
+                background-size:2.8rem;
+                background-repeat:no-repeat;
+            }
+            &.btn-addr::before{
+                background-image:url(./../images/icon/mypage/ico_home.svg);
+            }
+            &.btn-history::before{
+                background-image:url(./../images/icon/mypage/ico_history.svg)
+            }
+        }
+    }
+
+    //메뉴리스트
+    .menu-list{
+        li{
+            border-bottom:1px solid rgba(33,33,33,0.15);
+            a{
+                display:block;
+                width:100%;
+                padding:2rem;
+                font:400 1.6rem/2.1rem "Pretendard";
+                color:#212121;
+            }
+        }
+    }
+}

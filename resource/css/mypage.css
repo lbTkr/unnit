@@ -1,0 +1,502 @@
+@charset "UTF-8";
+/* ==========================================================================
+   Var
+   ========================================================================== */
+/* ==========================================================================
+   Fonts
+   ========================================================================== */
+@font-face {
+  font-family: "Pretendard";
+  src: url("../font/Pretendard-Thin.woff2") format("woff2"), url("../font/Pretendard-Thin.woff") format("woff");
+  font-weight: 100;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pretendard";
+  src: url("../font/Pretendard-ExtraLight.woff2") format("woff2"), url("../font/Pretendard-ExtraLight.woff") format("woff");
+  font-weight: 200;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pretendard";
+  src: url("../font/Pretendard-Light.woff2") format("woff2"), url("../font/Pretendard-Light.woff") format("woff");
+  font-weight: 300;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pretendard";
+  src: url("../font/Pretendard-Regular.woff2") format("woff2"), url("../font/Pretendard-Regular.woff") format("woff");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pretendard";
+  src: url("../font/Pretendard-Medium.woff2") format("woff2"), url("../font/Pretendard-Medium.woff") format("woff");
+  font-weight: 500;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pretendard";
+  src: url("../font/Pretendard-SemiBold.woff2") format("woff2"), url("../font/Pretendard-SemiBold.woff") format("woff");
+  font-weight: 600;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Pretendard";
+  src: url("../font/Pretendard-Bold.woff2") format("woff2"), url("../font/Pretendard-Bold.woff") format("woff");
+  font-weight: 700;
+  font-display: swap;
+}
+/* ==========================================================================
+   Reset
+   ========================================================================== */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  font-family: "Pretendard", -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif;
+  letter-spacing: -0.032rem;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+html, body {
+  height: 100%;
+  color: #000;
+  line-height: 1.2;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  background-color: transparent;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+  margin: 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+       appearance: none;
+}
+
+button,
+[role=button],
+a[role=button],
+input[type=button],
+input[type=submit] {
+  cursor: pointer;
+}
+
+i, address {
+  font-style: normal;
+}
+
+:root {
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --header-h: 4.8rem;
+  --top-h: 4.8rem;
+  --enter-h: 9.2rem;
+}
+
+.hide {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0); /* 구형 브라우저 대응 */
+  clip-path: inset(50%); /* 최신 브라우저 */
+  white-space: nowrap; /* 줄바꿈 방지 */
+  border: 0;
+}
+
+.bold {
+  font-weight: 700 !important;
+}
+
+#mainHeader {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  position: fixed;
+  z-index: 100;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4.8rem;
+  padding: 1.1rem 2rem;
+  background: #fff;
+}
+#mainHeader .logo {
+  width: 4.4rem;
+  background-image: url(./../images/logo/logo_unnit.svg);
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+#mainHeader .logo a {
+  display: block;
+  width: 100%;
+  text-indent: -9999rem;
+}
+#mainHeader .btn-noti {
+  width: 2.4rem;
+  height: 2.4rem;
+  margin-right: -0.9rem;
+  background-image: url(./../images/icon/comm/ri_notification-2-line.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+  overflow: hidden;
+}
+#mainHeader .btn-noti span {
+  display: block;
+  text-indent: -9999rem;
+}
+
+#subHeader {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4.8rem;
+  padding: 1.1rem 2rem;
+  background: #fff;
+}
+#subHeader .hd-tlt {
+  margin-left: 2.4rem;
+  font: 700 2rem/2.1rem "Pretendard";
+}
+#subHeader .btn-back {
+  display: block;
+  left: 2rem;
+  position: absolute;
+  width: 2.4rem;
+  height: 2.4rem;
+  background: url(./../images/icon/comm/ico_arrow_left.svg) center no-repeat;
+  overflow: hidden;
+}
+#subHeader .btn-back span {
+  display: block;
+  text-indent: -9999rem;
+}
+#subHeader .progress {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 0.4rem;
+  background: #d9d9d9;
+}
+#subHeader .progress .now {
+  display: block;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: var(--progress);
+  height: 0.4rem;
+  background: #212121;
+}
+
+main .head-title {
+  height: 6rem;
+  padding: 0 0 2rem;
+  font: 400 1.4rem/2rem "Pretendard";
+}
+main .head-title p {
+  color: #212121;
+}
+
+footer#btnArea {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 7.2rem;
+  padding: 0 2rem 2.4rem;
+}
+footer#btnArea .btn-action {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  width: 100%;
+  height: 4.8rem;
+  background: #212121;
+  border-radius: 0.8rem;
+}
+footer#btnArea .btn-action span {
+  font: 700 1.6rem/2.1rem "Pretendard";
+  color: #fff;
+}
+
+#utilMenu {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 0.7rem 2.5rem;
+  background: #fff;
+}
+#utilMenu button {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  position: relative;
+  width: 7.5rem;
+  height: 5rem;
+  padding: 3.5rem 0 0.3rem;
+}
+#utilMenu button::after {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 0.3rem;
+  left: 50%;
+  width: 3.2rem;
+  height: 3.2rem;
+  margin-left: -1.6rem;
+  background-color: #aeaeae;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  -webkit-mask-size: auto;
+  mask-repeat: no-repeat;
+  mask-position: center;
+  mask-size: auto;
+}
+#utilMenu button.home::after {
+  -webkit-mask-image: url(./../images/icon/comm/material-symbols_home-rounded.svg);
+  mask-image: url(./../images/icon/comm/material-symbols_home-rounded.svg);
+}
+#utilMenu button.msg::after {
+  -webkit-mask-image: url(./../images/icon/comm/majesticons_chat.svg);
+  mask-image: url(./../images/icon/comm/majesticons_chat.svg);
+}
+#utilMenu button.myInfo::after {
+  -webkit-mask-image: url(./../images/icon/comm/iconamoon_profile-fill.svg);
+  mask-image: url(./../images/icon/comm/iconamoon_profile-fill.svg);
+}
+#utilMenu button span {
+  font-size: 1rem;
+  color: #aeaeae;
+}
+#utilMenu button.on::after {
+  background-color: #000;
+}
+#utilMenu button.on span {
+  color: #000;
+}
+
+#myPageHeader {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  position: fixed;
+  left: 0;
+  top: 0;
+  right: 0;
+  z-index: 100;
+  height: 4.8rem;
+  padding: 0 2rem;
+}
+#myPageHeader .tlt {
+  font: 700 2rem/2.1rem "Pretendard";
+  color: #212121;
+}
+#myPageHeader .btn-setting {
+  display: block;
+  width: 2.4rem;
+  height: 2.4rem;
+  background: url(./../images/icon/mypage/ico_settings.svg) no-repeat center;
+}
+
+#myPage {
+  padding: 4.8rem 0 8.4rem;
+}
+#myPage .box-myInfo {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  width: 100%;
+  padding: 2.4rem 2rem 3.2rem;
+}
+#myPage .box-myInfo .name {
+  margin-bottom: 0.2rem;
+  font: 700 1.8rem/2.1rem "Pretendard";
+}
+#myPage .box-myInfo .account {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  height: 2.1rem;
+  font: 400 1.2rem/2.1rem "Pretendard";
+  color: #868686;
+}
+#myPage .box-myInfo .account::before {
+  content: "";
+  display: block;
+  width: 1.6rem;
+  height: 1.6rem;
+  margin-right: 0.25rem;
+  background-size: 1.6rem;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+#myPage .box-myInfo .account.kakao::before {
+  background-image: url(./../images/icon/mypage/ico_kakao_account.svg);
+}
+#myPage .ico-btn-box {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  height: 9rem;
+  padding: 0 2rem;
+  border: 1px solid rgba(33, 33, 33, 0.15);
+  border-width: 1px 0;
+}
+#myPage .ico-btn-box a {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  width: 50%;
+  height: 100%;
+  padding: 1.6rem 0;
+}
+#myPage .ico-btn-box a span {
+  font: 700 1.4rem/2.1rem "Pretendard";
+}
+#myPage .ico-btn-box a::before {
+  content: "";
+  display: block;
+  width: 2.8rem;
+  height: 2.8rem;
+  margin-bottom: 0.8rem;
+  background-position: center;
+  background-size: 2.8rem;
+  background-repeat: no-repeat;
+}
+#myPage .ico-btn-box a.btn-addr::before {
+  background-image: url(./../images/icon/mypage/ico_home.svg);
+}
+#myPage .ico-btn-box a.btn-history::before {
+  background-image: url(./../images/icon/mypage/ico_history.svg);
+}
+#myPage .menu-list li {
+  border-bottom: 1px solid rgba(33, 33, 33, 0.15);
+}
+#myPage .menu-list li a {
+  display: block;
+  width: 100%;
+  padding: 2rem;
+  font: 400 1.6rem/2.1rem "Pretendard";
+  color: #212121;
+}/*# sourceMappingURL=mypage.css.map */

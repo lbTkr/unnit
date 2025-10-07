@@ -185,12 +185,3 @@ footer{
 }
 
 //COMPONENTS======================================
-@supports (field-sizing: content) {
-  textarea.autogrow {
-    field-sizing: content; /* 내용에 맞춰 가로/세로 자동 */
-    overflow: hidden;      /* 자동 확장 시 스크롤 숨김 */
-    resize: none;          /* 드래그 핸들 제거(선호에 따라) */
-    /* 팁: 고정 width/height를 지정하면 자동 확장이 막힙니다. 
-       대신 min/max-* 만 쓰세요. */
-  }
-}
