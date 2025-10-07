@@ -245,6 +245,10 @@ i, address {
   background: #212121;
 }
 
+main {
+  height: 100vh;
+  height: 100dvh;
+}
 main .head-title {
   height: 6rem;
   padding: 0 0 2rem;
@@ -280,6 +284,9 @@ footer#btnArea .btn-action {
 footer#btnArea .btn-action span {
   font: 700 1.6rem/2.1rem "Pretendard";
   color: #fff;
+}
+footer#btnArea .btn-action:disabled {
+  background: #aaa;
 }
 
 #utilMenu {
@@ -358,15 +365,6 @@ footer#btnArea .btn-action span {
   color: #000;
 }
 
-@supports (field-sizing: content) {
-  textarea.autogrow {
-    field-sizing: content; /* 내용에 맞춰 가로/세로 자동 */
-    overflow: hidden; /* 자동 확장 시 스크롤 숨김 */
-    resize: none; /* 드래그 핸들 제거(선호에 따라) */
-    /* 팁: 고정 width/height를 지정하면 자동 확장이 막힙니다. 
-       대신 min/max-* 만 쓰세요. */
-  }
-}
 .chat-wrap {
   min-height: 100dvh;
   background: #fff;
@@ -492,15 +490,62 @@ footer#btnArea .btn-action span {
 }
 #chatArea #chatBox .date {
   margin: 2.4rem 0;
-  font: 400 1.3rem/1.6rem "Pretenadrd";
+  font-weight: 400;
+  font-size: 1.3rem;
+  line-height: 1.6rem;
   color: #212121;
 }
 #chatArea #chatBox .chat {
   position: relative;
-  max-width: 70%;
+  font-weight: 400;
+  font-size: 1.4rem;
+  color: #212121;
+  line-height: 1.7rem;
+}
+#chatArea #chatBox .chat .bubble {
   padding: 1.6rem;
-  font: 400 1.4rem/1.7rem "Pretendard";
-  background: #fafafa;
+  background-color: #fafafa;
+}
+#chatArea #chatBox .chat .bubble .detail-estimate {
+  margin-top: 2.4rem;
+}
+#chatArea #chatBox .chat .bubble .detail-estimate .service-name {
+  margin-bottom: 2rem;
+  font-weight: 700;
+  font-size: 2rem;
+  line-height: 2.4rem;
+}
+#chatArea #chatBox .chat .bubble .detail-estimate dl {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+}
+#chatArea #chatBox .chat .bubble .detail-estimate dl dt {
+  width: 9rem;
+  margin-bottom: auto;
+  font-weight: 400;
+  font-size: 1.4rem;
+  line-height: 1.7rem;
+  color: #737373;
+}
+#chatArea #chatBox .chat .bubble .detail-estimate dl dd {
+  width: calc(100% - 9rem);
+  margin-bottom: 0.8rem;
+  font-weight: 400;
+  font-size: 1.4rem;
+  line-height: 1.7rem;
+  color: #212121;
+}
+#chatArea #chatBox .chat .bubble .detail-estimate dl dd:only-of-type, #chatArea #chatBox .chat .bubble .detail-estimate dl dd:last-of-type {
+  margin-bottom: 0;
+}
+#chatArea #chatBox .chat .bubble .detail-estimate dl + dl {
+  margin-top: 2rem;
+}
+#chatArea #chatBox .chat .bubble + .bubble {
+  margin-top: 1.6rem;
 }
 #chatArea #chatBox .chat .time {
   position: absolute;
@@ -509,8 +554,43 @@ footer#btnArea .btn-action span {
   color: #737373;
 }
 #chatArea #chatBox .chat.left {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  max-width: 88%;
   margin-right: auto;
-  border-radius: 1.6rem 1.6rem 1.6rem 0;
+}
+#chatArea #chatBox .chat.left .profile-pic {
+  -webkit-box-flex: 0;
+      -ms-flex: none;
+          flex: none;
+  width: 4.8rem;
+  height: 4.8rem;
+  margin-right: 1rem;
+  margin-bottom: auto;
+  background-color: #d9d9d9;
+  border: 1px solid rgba(33, 33, 33, 0.15);
+  border-radius: 1.6rem;
+}
+#chatArea #chatBox .chat.left .name {
+  margin-bottom: 0.6rem;
+  font: 600 1.3rem/1.6rem "Pretenadrd";
+  color: #212121;
+}
+#chatArea #chatBox .chat.left .bubble-wrap {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: flex-start;
+}
+#chatArea #chatBox .chat.left .bubble-wrap .bubble {
+  border-radius: 0 1.6rem 1.6rem 1.6rem;
 }
 #chatArea #chatBox .chat.left .time {
   right: 0;
@@ -518,38 +598,16 @@ footer#btnArea .btn-action span {
           transform: translateX(calc(100% + 0.8rem));
 }
 #chatArea #chatBox .chat.right {
+  max-width: 70%;
   margin-left: auto;
+}
+#chatArea #chatBox .chat.right .bubble {
   border-radius: 1.6rem 1.6rem 0 1.6rem;
 }
 #chatArea #chatBox .chat.right .time {
   left: 0;
   -webkit-transform: translateX(calc(-100% - 0.8rem));
           transform: translateX(calc(-100% - 0.8rem));
-}
-#chatArea #chatBox .chat .detail-estimate {
-  margin-top: 2.4rem;
-}
-#chatArea #chatBox .chat .detail-estimate dl {
-  display: -webkit-box;
-  display: -ms-flexbox;
-  display: flex;
-  -ms-flex-wrap: wrap;
-      flex-wrap: wrap;
-}
-#chatArea #chatBox .chat .detail-estimate dl dt {
-  width: 9rem;
-  margin-bottom: auto;
-  font: 400 1.4rem/1.7rem "Pretenadrd";
-  color: #737373;
-}
-#chatArea #chatBox .chat .detail-estimate dl dd {
-  width: calc(100% - 9rem);
-  margin-bottom: 0.8rem;
-  font: 400 1.4rem/1.7rem "Pretenadrd";
-  color: #212121;
-}
-#chatArea #chatBox .chat .detail-estimate dl + dl {
-  margin-top: 2rem;
 }
 #chatArea #chatBox .chat + .chat {
   margin-top: 2.4rem;
@@ -615,7 +673,7 @@ footer#btnArea .btn-action span {
   gap: 0.6rem;
   width: 100%;
   min-height: 3.6rem;
-  padding-left: 1rem;
+  padding: 0.9rem 0 0.9rem 1rem;
   border-radius: 999rem;
   border-radius: 3rem;
   background: #fafafa;
@@ -640,6 +698,7 @@ footer#btnArea .btn-action span {
   display: block;
   width: 3.6rem;
   height: 3.6rem;
+  margin: -0.9rem 0;
   background: url(./../images/icon/chat/ico_emoji.svg) no-repeat center;
   background-size: 2.4rem;
 }

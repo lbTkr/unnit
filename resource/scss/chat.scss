@@ -102,15 +102,60 @@
         padding:0 2rem calc(var(--enter-h) + 2rem);
         .date{
             margin:2.4rem 0;
-            font:400 1.3rem/1.6rem "Pretenadrd";
+            font-weight:400;
+            font-size:1.3rem;
+            line-height:1.6rem;
             color:#212121;
         }
         .chat{
             position:relative;
-            max-width:70%;            
-            padding:1.6rem;
-            font:400 1.4rem/1.7rem "Pretendard";
-            background:#fafafa;
+            font-weight:400;
+            font-size:1.4rem;
+            color:#212121;
+            line-height:1.7rem;
+            .bubble{ 
+                padding:1.6rem;
+                background-color:#fafafa;
+                .detail-estimate{
+                    margin-top:2.4rem;
+                    .service-name{
+                        margin-bottom:2rem;
+                        font-weight:700;
+                        font-size:2rem;
+                        line-height:2.4rem;
+                    }
+                    dl{
+                        display:flex;
+                        flex-wrap:wrap;
+                        dt{
+                            width:9rem;
+                            margin-bottom:auto;
+                            font-weight:400;
+                            font-size:1.4rem;
+                            line-height:1.7rem;
+                            color:#737373;
+                        }
+                        dd{
+                            width:calc(100% - 9rem);
+                            margin-bottom:0.8rem;
+                            font-weight:400;
+                            font-size:1.4rem;
+                            line-height:1.7rem;
+                            color:#212121;
+                            &:only-of-type,
+                            &:last-of-type{
+                                margin-bottom:0;
+                            }
+                        }
+                        &+dl{
+                            margin-top:2rem;
+                        }
+                    }
+                }
+                &+.bubble{
+                    margin-top:1.6rem;
+                }
+            }
             .time{
                 position:absolute;
                 bottom:0;
@@ -118,41 +163,46 @@
                 color:#737373;
             }
             &.left{
+                display:flex;
+                max-width:88%;
                 margin-right:auto;
-                border-radius:1.6rem 1.6rem 1.6rem 0;
+                .profile-pic{
+                    flex:none;
+                    width:4.8rem;
+                    height:4.8rem;
+                    margin-right:1rem;
+                    margin-bottom:auto;
+                    background-color:#d9d9d9;
+                    border:1px solid rgba(33,33,33,0.15);
+                    border-radius:1.6rem;
+                }
+                .name{
+                    margin-bottom:0.6rem;
+                    font:600 1.3rem/1.6rem "Pretenadrd";
+                    color:#212121;
+                }
+                .bubble-wrap{
+                    display:flex;
+                    flex-direction:column;
+                    align-items:flex-start;
+                    .bubble{
+                        border-radius:0 1.6rem 1.6rem 1.6rem;
+                    }
+                }
                 .time{
                     right:0;
                     transform:translateX(calc(100% + 0.8rem));
                 }
             }
             &.right{
+                max-width:70%;
                 margin-left:auto;
+                .bubble{
                 border-radius:1.6rem 1.6rem 0 1.6rem;
+                }
                 .time{
                     left:0;
                     transform:translateX(calc(-100% - 0.8rem));
-                }
-            }
-            .detail-estimate{
-                margin-top:2.4rem;
-                dl{
-                    display:flex;
-                    flex-wrap:wrap;
-                    dt{
-                        width:9rem;
-                        margin-bottom:auto;
-                        font:400 1.4rem/1.7rem "Pretenadrd";
-                        color:#737373;
-                    }
-                    dd{
-                        width:calc(100% - 9rem);
-                        margin-bottom:0.8rem;
-                        font:400 1.4rem/1.7rem "Pretenadrd";
-                        color:#212121;
-                    }
-                    &+dl{
-                        margin-top:2rem;
-                    }
                 }
             }
             &+.chat{
@@ -223,7 +273,7 @@
         // width:calc(100% - ((3.6rem + 0.7rem) * 2));
         width:100%;
         min-height:3.6rem;
-        padding-left:1rem;
+        padding:0.9rem 0 0.9rem 1rem;
         border-radius:999rem;
         border-radius:3rem;
         background:#fafafa;
@@ -246,6 +296,7 @@
             display:block;
             width:3.6rem;
             height:3.6rem;
+            margin:-0.9rem 0;
             background:url(./../images/icon/chat/ico_emoji.svg) no-repeat center;
             background-size:2.4rem;
         }
