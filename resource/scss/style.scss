@@ -76,7 +76,7 @@ main{
     
 }
 
-//컴포넌트 디자인==========================================
+//섹션 디자인==========================================
 /*타이틀*/
 .box-opt{
     padding:0 1.8rem;
@@ -147,8 +147,120 @@ main{
         }
     }
 }
+/*진행예정 서비스 상세정보*/
+.service-detail{
+    .info-tit{
+        padding:2.4rem 0 0.8rem;
+        font:700 1.5rem/1.2 "Pretendard";
+        color:#000;
+    }
+    .ico-line{
+        width:calc(100% + (2rem * 2));
+        margin:0 -2rem;
+        border-top:1px solid rgba(33,33,33,0.15);
+        li{
+            display:flex;
+            align-items:center;
+            padding:2rem;
+            border-bottom:1px solid rgba(33,33,33,0.15);
+            &::before{
+                content:'';
+                display:block;
+                position:relative;
+                width:2rem;
+                height:2rem;
+                margin-right:1.2rem;
+                background-position:center;
+                background-repeat:no-repeat;
+                background-size:2rem;
+            }
+            &.check::before{
+                background-image:url(./../images/icon/ico_check_filled.svg);
+            }
+            &.location::before{
+                background-image:url(./../images/icon/ico_location_filled.svg);
+            }
+            .text{
+                display:flex;
+                flex-direction:column;
+                .tit{
+                    font:700 1.8rem/2.1rem "Pretendard";
+                    color:#212121;
+                }
+                .addr{
+                    display:block;
+                    margin-top:0.2rem;
+                    font:400 1.3rem/2.1rem "Pretendard";
+                    color:#737373;
+                }
+            }
+            .btn-edit{
+                width:3rem;
+                height:4.4rem;
+                margin-left:auto;
+                background:url(./../images/icon/ico_edit.svg) no-repeat 100% center;
+            }
+        }
+    }
+    .box-line{
+        display:flex;
+        flex-direction:column;
+        gap:0.8rem;
+        li{
+            display:flex;
+            justify-content:space-between;
+            position:relative;
+            padding:1.6rem;
+            border:1px solid rgba(33,33,33,0.15);
+            border-radius:0.8rem;
+            .text{
+                display:flex;
+                flex-direction:column;
+                .tit{
+                    font:700 1.8rem/2.1rem "Pretendard";
+                    color:#212121;
+                }
+                .desc{
+                    display:block;
+                    margin-top:0.3rem;
+                    font:400 1.3rem/1.6rem "Pretendard";
+                    color:#737373;
+                }
+            }
+            .btn-show-detail{
+                display:flex;
+                align-items:flex-start;
+                justify-content:flex-end;
+                position:absolute;
+                left:0;
+                right:0;
+                bottom:0;
+                top:0;
+                margin-bottom:auto;
+                padding:1.6rem;
+                span{
+                    font:400 1.3rem/1.6rem "Pretendard";
+                    color:#212121;
+                }
+                &::after{
+                    content:'';
+                    display:block;
+                    position:relative;
+                    width:1.6rem;
+                    height:1.6rem;
+                    margin-top:-0.2rem;
+                    background:url(./../images/icon/ico_arrow_right.svg) no-repeat center;
+                }
+            }
+        }
+    }
+    &+.service-detail{
+        margin-top:0.8rem;
+    }
+}
 
 
+//개별 컴포넌트 디자인==========================================
 /*옵션 선택 컴포넌트 박스영역*/
 .set-opt{
     ul{

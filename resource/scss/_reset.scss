@@ -87,6 +87,9 @@ input[type="button"],
 input[type="submit"] {
   cursor:pointer;
 }
+i,address {
+  font-style:normal;
+}
 
 .hide{
   position: absolute !important;

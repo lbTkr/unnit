@@ -123,6 +123,10 @@ input[type=submit] {
   cursor: pointer;
 }
 
+i, address {
+  font-style: normal;
+}
+
 .hide {
   position: absolute !important;
   width: 1px;
@@ -209,7 +213,7 @@ input[type=submit] {
   position: absolute;
   width: 2.4rem;
   height: 2.4rem;
-  background: url(./../images/icon/ico_back.svg) center no-repeat;
+  background: url(./../images/icon/ico_arrow_left.svg) center no-repeat;
   overflow: hidden;
 }
 #subHeader .btn-back span {
@@ -504,6 +508,145 @@ main#mainSec {
 }
 .result-estimate .box + .box {
   border-top: 1px solid rgba(33, 33, 33, 0.15);
+}
+
+/*진행예정 서비스 상세정보*/
+.service-detail .info-tit {
+  padding: 2.4rem 0 0.8rem;
+  font: 700 1.5rem/1.2 "Pretendard";
+  color: #000;
+}
+.service-detail .ico-line {
+  width: calc(100% + 4rem);
+  margin: 0 -2rem;
+  border-top: 1px solid rgba(33, 33, 33, 0.15);
+}
+.service-detail .ico-line li {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  padding: 2rem;
+  border-bottom: 1px solid rgba(33, 33, 33, 0.15);
+}
+.service-detail .ico-line li::before {
+  content: "";
+  display: block;
+  position: relative;
+  width: 2rem;
+  height: 2rem;
+  margin-right: 1.2rem;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 2rem;
+}
+.service-detail .ico-line li.check::before {
+  background-image: url(./../images/icon/ico_check_filled.svg);
+}
+.service-detail .ico-line li.location::before {
+  background-image: url(./../images/icon/ico_location_filled.svg);
+}
+.service-detail .ico-line li .text {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
+.service-detail .ico-line li .text .tit {
+  font: 700 1.8rem/2.1rem "Pretendard";
+  color: #212121;
+}
+.service-detail .ico-line li .text .addr {
+  display: block;
+  margin-top: 0.2rem;
+  font: 400 1.3rem/2.1rem "Pretendard";
+  color: #737373;
+}
+.service-detail .ico-line li .btn-edit {
+  width: 3rem;
+  height: 4.4rem;
+  margin-left: auto;
+  background: url(./../images/icon/ico_edit.svg) no-repeat 100% center;
+}
+.service-detail .box-line {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 0.8rem;
+}
+.service-detail .box-line li {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  position: relative;
+  padding: 1.6rem;
+  border: 1px solid rgba(33, 33, 33, 0.15);
+  border-radius: 0.8rem;
+}
+.service-detail .box-line li .text {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
+.service-detail .box-line li .text .tit {
+  font: 700 1.8rem/2.1rem "Pretendard";
+  color: #212121;
+}
+.service-detail .box-line li .text .desc {
+  display: block;
+  margin-top: 0.3rem;
+  font: 400 1.3rem/1.6rem "Pretendard";
+  color: #737373;
+}
+.service-detail .box-line li .btn-show-detail {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: flex-start;
+  -webkit-box-pack: end;
+      -ms-flex-pack: end;
+          justify-content: flex-end;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  top: 0;
+  margin-bottom: auto;
+  padding: 1.6rem;
+}
+.service-detail .box-line li .btn-show-detail span {
+  font: 400 1.3rem/1.6rem "Pretendard";
+  color: #212121;
+}
+.service-detail .box-line li .btn-show-detail::after {
+  content: "";
+  display: block;
+  position: relative;
+  width: 1.6rem;
+  height: 1.6rem;
+  margin-top: -0.2rem;
+  background: url(./../images/icon/ico_arrow_right.svg) no-repeat center;
+}
+.service-detail + .service-detail {
+  margin-top: 0.8rem;
 }
 
 /*옵션 선택 컴포넌트 박스영역*/
