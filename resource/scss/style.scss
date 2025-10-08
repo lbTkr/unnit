@@ -362,6 +362,132 @@ main{
         }
     }
 }
+/*전문가(언니) - 문의내역 리스트*/
+.box-request-mngmnt{
+    margin:1.3rem 0 1.6rem;
+    .tlt{
+        padding:2rem 2rem 0.8rem;
+        font-size:1.6rem;
+        font-weight:700;
+        color:#212121;
+        line-height:1.9rem;
+    }
+    ul{
+        display:flex;
+        align-items:center;
+        justify-content:space-around;
+        li{
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            flex-direction:column;
+            .desc{
+                padding:1.5rem 0 0;
+                font-size:1.5rem;
+                color:#555;
+                line-height:2.1rem;
+            }
+            a{
+                padding:0.5rem 2rem 1.6rem;
+                font-size:1.5rem;
+                font-weight:400;
+                color:#000;
+                line-height:2.1rem;
+            }
+        }
+    }
+}
+/*전문가(언니) - 진행예정 내역*/
+.box-scheduled{
+    .tlt{
+        padding:2rem 2rem 0.8rem;
+        font-size:1.6rem;
+        font-weight:700;
+        color:#212121;
+        line-height:1.9rem;
+    }
+    ul{
+        display:flex;
+        flex-direction:column;
+        gap:1.8rem;
+        padding:0.5rem 2rem;
+        li{
+            position:relative;
+            border:1px solid rgba(33,33,33,0.15);
+            border-radius:0.8rem;
+            .text{
+                display:flex;
+                flex-direction:column;
+                padding:1.6rem;
+                .date{
+                    margin-bottom:1.6rem;
+                    font-size:1.4rem;
+                    font-weight:600;
+                    color:#212121;
+                    line-height:1.7rem;
+                }
+                .service-name{
+                    margin-bottom:0.3rem;
+                    font-size:1.8rem;
+                    font-weight:600;
+                    color:#212121;
+                    line-height:2.1rem;
+                }
+                .detail{
+                    display:flex;
+                    align-items:center;
+                    justify-content:flex-start;
+                    span{
+                        display:flex;
+                        align-items:center;
+                        position:relative;
+                        font-size:1.3rem;
+                        font-weight:400;
+                        color:#737373;
+                        line-height:1.6rem;
+                        &+span{
+                            &::before{
+                                content:'';
+                                display:block;
+                                width:1px;
+                                height:1rem;
+                                margin:0 0.8rem;
+                                background:#b3b3b3;
+                            }
+                        }
+                    }
+                }
+            }
+            a{
+                display:flex;
+                justify-content:flex-end;
+                align-items:flex-start;
+                position:absolute;
+                left:0;
+                right:0;
+                bottom:0;
+                top:0;
+                padding:1.6rem 3.2rem 1.6rem 1.6rem;
+                font-size:1.3rem;
+                font-weight:400;
+                color:#212121;
+                line-height:1.6rem;
+                text-indent:-1.6rem;
+                &::after{
+                    content:'';
+                    display:block;
+                    position:absolute;
+                    right:1.6rem;
+                    top:1.5rem;
+                    width:1.6rem;
+                    height:1.6rem;
+                    background:url(./../images/icon/comm/ico_arrow_right.svg) no-repeat center;
+                    background-size:1.6rem;
+                }
+            }
+        }
+    }
+}
 
 
 //개별 컴포넌트 디자인==========================================
