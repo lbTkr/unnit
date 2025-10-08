@@ -426,7 +426,8 @@ footer#btnArea .btn-action:disabled {
 #myPage .head-title2 .sub {
   font: 400 1.4rem/1.2 "Pretendard";
 }
-#myPage .box-myInfo {
+
+.box-myInfo {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
@@ -443,11 +444,11 @@ footer#btnArea .btn-action:disabled {
   width: 100%;
   padding: 2.4rem 2rem 3.2rem;
 }
-#myPage .box-myInfo .name {
+.box-myInfo .name {
   margin-bottom: 0.2rem;
   font: 700 1.8rem/2.1rem "Pretendard";
 }
-#myPage .box-myInfo .account {
+.box-myInfo .account {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
@@ -461,7 +462,7 @@ footer#btnArea .btn-action:disabled {
   font: 400 1.2rem/2.1rem "Pretendard";
   color: #868686;
 }
-#myPage .box-myInfo .account::before {
+.box-myInfo .account::before {
   content: "";
   display: block;
   width: 1.6rem;
@@ -471,10 +472,11 @@ footer#btnArea .btn-action:disabled {
   background-position: center;
   background-repeat: no-repeat;
 }
-#myPage .box-myInfo .account.kakao::before {
+.box-myInfo .account.kakao::before {
   background-image: url(./../images/icon/mypage/ico_kakao_account.svg);
 }
-#myPage .ico-btn-box {
+
+.ico-btn-box {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
@@ -489,7 +491,7 @@ footer#btnArea .btn-action:disabled {
   border: 1px solid rgba(33, 33, 33, 0.15);
   border-width: 1px 0;
 }
-#myPage .ico-btn-box a {
+.ico-btn-box a {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
@@ -507,10 +509,10 @@ footer#btnArea .btn-action:disabled {
   height: 100%;
   padding: 1.6rem 0;
 }
-#myPage .ico-btn-box a span {
+.ico-btn-box a span {
   font: 700 1.4rem/2.1rem "Pretendard";
 }
-#myPage .ico-btn-box a::before {
+.ico-btn-box a::before {
   content: "";
   display: block;
   width: 2.8rem;
@@ -520,23 +522,25 @@ footer#btnArea .btn-action:disabled {
   background-size: 2.8rem;
   background-repeat: no-repeat;
 }
-#myPage .ico-btn-box a.btn-addr::before {
+.ico-btn-box a.btn-addr::before {
   background-image: url(./../images/icon/mypage/ico_home.svg);
 }
-#myPage .ico-btn-box a.btn-history::before {
+.ico-btn-box a.btn-history::before {
   background-image: url(./../images/icon/mypage/ico_history.svg);
 }
-#myPage .menu-list li {
+
+.menu-list li {
   border-bottom: 1px solid rgba(33, 33, 33, 0.15);
 }
-#myPage .menu-list li a {
+.menu-list li a {
   display: block;
   width: 100%;
   padding: 2rem;
   font: 400 1.6rem/2.1rem "Pretendard";
   color: #212121;
 }
-#myPage .address-manage {
+
+.address-manage {
   -webkit-box-align: center;
       -ms-flex-align: center;
           align-items: center;
@@ -544,13 +548,14 @@ footer#btnArea .btn-action:disabled {
       -ms-flex-pack: start;
           justify-content: start;
 }
-#myPage .addr-list {
+
+.addr-list {
   width: 100%;
 }
-#myPage .addr-list:not(:has(*)) {
+.addr-list:not(:has(*)) {
   height: 100%;
 }
-#myPage .addr-list:not(:has(*))::before {
+.addr-list:not(:has(*))::before {
   content: "아직 등록된 주소가 없어요.\a지금 바로 언닛에서 문의해보세요.";
   white-space: pre-line;
   display: inline-block;
@@ -562,7 +567,7 @@ footer#btnArea .btn-action:disabled {
   color: #212121;
   text-align: center;
 }
-#myPage .addr-list ul li {
+.addr-list ul li {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
@@ -572,7 +577,7 @@ footer#btnArea .btn-action:disabled {
   padding: 2rem 2rem 1.2rem;
   border-bottom: 1px solid rgba(33, 33, 33, 0.15);
 }
-#myPage .addr-list ul li::before {
+.addr-list ul li::before {
   content: "";
   display: block;
   width: 2rem;
@@ -581,7 +586,7 @@ footer#btnArea .btn-action:disabled {
   background: url(./../images/icon/comm/ico_location_filled.svg) no-repeat center;
   background-size: 2rem;
 }
-#myPage .addr-list ul li .text {
+.addr-list ul li .text {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
@@ -590,31 +595,31 @@ footer#btnArea .btn-action:disabled {
       -ms-flex-direction: column;
           flex-direction: column;
 }
-#myPage .addr-list ul li .text .name {
+.addr-list ul li .text .name {
   margin-bottom: 0.2rem;
   font: 600 1.8rem/2.1rem "Pretendard";
   color: #212121;
 }
-#myPage .addr-list ul li .text .addr {
+.addr-list ul li .text .addr {
   margin-bottom: 0.2rem;
   font: 400 1.3rem/2.1rem "Pretendard";
   color: #737373;
 }
-#myPage .addr-list ul li .text .btn-wrap {
+.addr-list ul li .text .btn-wrap {
   margin-left: -0.8rem;
 }
-#myPage .addr-list ul li .text .btn-wrap button {
+.addr-list ul li .text .btn-wrap button {
   position: relative;
 }
-#myPage .addr-list ul li .text .btn-wrap button span {
+.addr-list ul li .text .btn-wrap button span {
   padding: 0.8rem;
   font: 400 1.3rem/2.1rem "Pretendard";
   color: #737373;
 }
-#myPage .addr-list ul li .text .btn-wrap button + button {
+.addr-list ul li .text .btn-wrap button + button {
   margin-left: 1px;
 }
-#myPage .addr-list ul li .text .btn-wrap button + button::before {
+.addr-list ul li .text .btn-wrap button + button::before {
   content: "";
   display: block;
   position: absolute;
@@ -624,4 +629,251 @@ footer#btnArea .btn-action:disabled {
   height: 0.8rem;
   margin-top: -0.4rem;
   background: #737373;
+}
+
+.used-service .tab-btns {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 0.5rem;
+  padding: 1.6rem 2rem;
+}
+.used-service .tab-btns .tab {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  width: 6.8rem;
+  height: 3.4rem;
+  background: #fff;
+  border: 1px solid rgba(33, 33, 33, 0.15);
+  border-radius: 999rem;
+}
+.used-service .tab-btns .tab span {
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: #000;
+  line-height: 1.7rem;
+  pointer-events: none;
+}
+.used-service .tab-btns .tab.on {
+  background: #1f1f1f;
+}
+.used-service .tab-btns .tab.on span {
+  color: #fff;
+  border-color: #1f1f1f;
+}
+.used-service .inquiry-history .no-history {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  margin-top: 23vh;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+.used-service .inquiry-history .no-history p {
+  padding: 2rem;
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: #212121;
+  line-height: 2.1rem;
+  text-align: center;
+}
+.used-service .inquiry-history .no-history .btn-active {
+  background: #212121;
+  border-radius: 0.8rem;
+}
+.used-service .inquiry-history .no-history .btn-active span {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  padding: 1.35rem 4rem;
+  font-weight: 600;
+  font-size: 1.6rem;
+  color: #fff;
+  line-height: 2.1rem;
+}
+.used-service .inquiry-history .tab-panel [role=tabpanel] {
+  display: none;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  padding: 0 2rem;
+}
+.used-service .inquiry-history .tab-panel [role=tabpanel] ul {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 2.5rem;
+  padding: 0.5rem 0;
+}
+.used-service .inquiry-history .tab-panel [role=tabpanel] ul li {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  position: relative;
+  padding: 1.6rem;
+  border: 1px solid rgba(33, 33, 33, 0.15);
+  border-radius: 0.8rem;
+}
+.used-service .inquiry-history .tab-panel [role=tabpanel] ul li .text {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
+.used-service .inquiry-history .tab-panel [role=tabpanel] ul li .text .date {
+  margin-bottom: 1.6rem;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #212121;
+  line-height: 1.7rem;
+}
+.used-service .inquiry-history .tab-panel [role=tabpanel] ul li .text .service-name {
+  margin-bottom: 0.3rem;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #212121;
+  line-height: 2.1rem;
+}
+.used-service .inquiry-history .tab-panel [role=tabpanel] ul li .text .detail {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: start;
+      -ms-flex-pack: start;
+          justify-content: flex-start;
+}
+.used-service .inquiry-history .tab-panel [role=tabpanel] ul li .text .detail span {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  position: relative;
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: #737373;
+  line-height: 1.6rem;
+}
+.used-service .inquiry-history .tab-panel [role=tabpanel] ul li .text .detail span + span::before {
+  content: "";
+  display: block;
+  width: 1px;
+  height: 1rem;
+  margin: 0 0.8rem;
+  background: #b3b3b3;
+}
+.used-service .inquiry-history .tab-panel [role=tabpanel] ul li .pic {
+  -webkit-box-flex: 0;
+      -ms-flex: none;
+          flex: none;
+  width: 4.8rem;
+  height: 4.8rem;
+  margin-top: 3.3rem;
+  background-color: #e8e8e8;
+  border: 1px solid rgba(33, 33, 33, 0.15);
+  border-radius: 1.6rem;
+}
+.used-service .inquiry-history .tab-panel [role=tabpanel] ul li a {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: end;
+      -ms-flex-pack: end;
+          justify-content: flex-end;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: flex-start;
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 9rem;
+  height: 4rem;
+  padding: 1.6rem 3.2rem 0 0;
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: #212121;
+  line-height: 1.6rem;
+  text-indent: -1.6rem;
+}
+.used-service .inquiry-history .tab-panel [role=tabpanel] ul li a::after {
+  content: "";
+  display: block;
+  position: absolute;
+  right: 1.6rem;
+  top: 1.5rem;
+  width: 1.6rem;
+  height: 1.6rem;
+  background: url(./../images/icon/comm/ico_arrow_right.svg) no-repeat center;
+  background-size: 1.6rem;
+}
+.used-service .inquiry-history .tab-panel [role=tabpanel] ul li [class^=btn-] {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  width: 100%;
+  height: 3.8rem;
+  margin-top: 1.6rem;
+  border-radius: 0.8rem;
+}
+.used-service .inquiry-history .tab-panel [role=tabpanel] ul li [class^=btn-].btn-active {
+  background: #212121;
+}
+.used-service .inquiry-history .tab-panel [role=tabpanel] ul li [class^=btn-].btn-sub {
+  background: #aaa;
+}
+.used-service .inquiry-history .tab-panel [role=tabpanel] ul li [class^=btn-].btn-comm {
+  background: #fff;
+  border: 1px solid #aeaeae;
+}
+.used-service .inquiry-history .tab-panel [role=tabpanel] ul li [class^=btn-].btn-comm span {
+  color: #aeaeae;
+}
+.used-service .inquiry-history .tab-panel [role=tabpanel] ul li [class^=btn-] span {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #fff;
+  line-height: 1.7rem;
+}
+.used-service .inquiry-history .tab-panel [role=tabpanel].on {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
 }/*# sourceMappingURL=mypage.css.map */

@@ -1,4 +1,6 @@
-//subHeader
+/**
+ * subHeader | 진행단계(Progress) 표시 함수
+ */
 const subHeader = document.querySelector("#subHeader");
 
 if (subHeader && subHeader.hasAttribute("nowPage")) {
