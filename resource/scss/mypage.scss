@@ -43,6 +43,9 @@
 }
 #myPage{
     padding:$header-height 0 calc(2rem + 6.4rem);
+    .head-title{
+        padding:0 2rem 2rem;
+    }
     .head-title2{
         display:flex;
         flex-direction:column;
@@ -424,4 +427,67 @@
         }
     }
     
+}
+
+//문의 수정하기
+.edit-inquiry{
+    margin-top:2rem;
+    padding:0 2rem;
+    .inquiry{
+        display:flex;
+        flex-direction:column;
+        position:relative;
+        margin-bottom:2rem;
+        padding:2rem;
+        background:#fafafa;
+        border-radius:1.6rem;
+        .service-name{
+            margin-bottom:2rem;
+            font-size:2rem;
+            font-weight:700;
+            color:#212121;
+            line-height:2.4rem;
+        }
+        dl{
+            display:flex;
+            flex-wrap:wrap;
+            width:100%;
+            dt{
+                flex:none;
+                width:9rem;
+                font-size:1.4rem;
+                font-weight:400;
+                color:#737373;
+                line-height:1.7rem;
+            }
+            dd{
+                width:calc(100% - 9rem);
+                font-weight:400;
+                font-size:1.4rem;
+                color:#212121;
+                line-height:1.7rem;
+                &:not(:last-child){
+                    margin-bottom:0.8rem;
+                }
+            }
+            &+dl{
+                margin-top:2rem;
+            }
+        }
+        .btn-edit{
+            display:block;
+            position:absolute;
+            right:0;
+            top:0;
+            font-size:1.4rem;
+            font-weight:400;
+            color:#212121;
+            line-height:1.7rem;
+            span{
+                display:block;
+                padding:2.7rem 2rem;
+                pointer-events:none;
+            }
+        }
+    }
 }
