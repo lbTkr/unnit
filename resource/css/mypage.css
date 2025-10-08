@@ -951,4 +951,175 @@ footer#btnArea .btn-action:disabled {
   display: block;
   padding: 2.7rem 2rem;
   pointer-events: none;
+}
+
+.used-service-detail {
+  padding: 0 2rem;
+}
+.used-service-detail .box {
+  padding: 1.6rem;
+  border: 1px solid rgba(33, 33, 33, 0.15);
+  border-radius: 0.8rem;
+}
+.used-service-detail .top {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  padding: 0 0 1.6rem;
+}
+.used-service-detail .top .date {
+  margin-bottom: 0.3rem;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #212121;
+  line-height: 2.4rem;
+}
+.used-service-detail .top .desc {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin-bottom: 2rem;
+}
+.used-service-detail .top .desc span {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: #212121;
+  line-height: 1.6rem;
+}
+.used-service-detail .top .desc span + span::before {
+  content: "";
+  display: block;
+  width: 1px;
+  height: 0.8rem;
+  margin: 0 0.8rem;
+  background: #c7c7c7;
+}
+.used-service-detail .top dl {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+}
+.used-service-detail .top dl dt {
+  display: block;
+  -webkit-box-flex: 0;
+      -ms-flex: none;
+          flex: none;
+  width: 9rem;
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: #737373;
+  line-height: 1.7rem;
+}
+.used-service-detail .top dl dd {
+  width: calc(100% - 9rem);
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: #212121;
+  line-height: 1.7rem;
+}
+.used-service-detail .top dl dd:not(:last-of-type) {
+  margin-bottom: 0.8rem;
+}
+.used-service-detail .btm {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: start;
+      -ms-flex-align: start;
+          align-items: flex-start;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  padding: 2rem 0 0;
+  border-top: 1px solid rgba(33, 33, 33, 0.15);
+}
+.used-service-detail .btm .text {
+  margin-bottom: 2rem;
+}
+.used-service-detail .btm .text .business-name {
+  margin-bottom: 0.3rem;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #212121;
+  line-height: 2.1rem;
+}
+.used-service-detail .btm .text .desc {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  margin-bottom: 1.2rem;
+}
+.used-service-detail .btm .text .desc span {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: #737373;
+  line-height: 1.6rem;
+}
+.used-service-detail .btm .text .desc span + span::before {
+  content: "";
+  display: block;
+  width: 1px;
+  height: 0.8rem;
+  margin: 0 0.8rem;
+  background: #c7c7c7;
+}
+.used-service-detail .btm .text .detail-info {
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: #212121;
+  line-height: 1.7rem;
+}
+.used-service-detail .btm .pic {
+  width: 4.8rem;
+  height: 4.8rem;
+  background-color: #e8e8e8;
+  border: 1px solid rgba(33, 33, 33, 0.15);
+  border-radius: 1.6rem;
+}
+.used-service-detail .btm .btn-active {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  width: 100%;
+  height: 3.7rem;
+  background: #212121;
+  border-radius: 0.8rem;
+}
+.used-service-detail .btm .btn-active span {
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: #fff;
+  line-height: 1.7rem;
 }/*# sourceMappingURL=mypage.css.map */
