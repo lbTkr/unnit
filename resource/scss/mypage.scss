@@ -2,9 +2,7 @@
 @import "reset";
 @import "common";
 
-.wrap-mypage{
-
-}
+//마이페이지 헤더
 #myPageHeader{
     display:flex;
     align-items:center;
@@ -60,6 +58,7 @@
     }
 }
 
+//나의 정보
 .box-myInfo{
     display:flex;
     flex-direction:column;
@@ -759,6 +758,86 @@
                 color:#737373;
                 line-height:1.4rem;
                 text-align:right;
+            }
+        }
+    }
+}
+
+/* 언니(기술자)화면**********************************************/
+//내 정보 메인
+.unnie-menu-wrap{
+    padding:1.6rem 2rem 0;
+    //공지영역
+    .box-notice{
+        display:flex;
+        flex-wrap:wrap;
+        align-items:center;
+        justify-content:space-between;
+        margin-bottom:1.6rem;
+        .tlt{
+            margin-bottom:0.8rem;
+            font-size:1.5rem;
+            font-weight:600;
+            color:#212121;
+            line-height:1.8rem;
+            &::before{
+                content:'📌';
+                display:inline-block;
+            }
+        }
+        .btn-edit{
+            font-size:1.4rem;
+            font-weight:400;
+            color:#8d8d8d;
+            line-height:1.7rem;
+        }
+        .noti{
+            width:100%;
+            padding:1rem;
+            font-size:1.6rem;
+            line-height:2.1rem;
+            color:#141414;
+            background:#fafafa;
+            border-radius:0.4rem;
+            border:1px solid rgba(33,33,33,0.15);
+        }
+    }
+    //메뉴영역
+    .box-menu{
+        display:flex;
+        flex-wrap:wrap;
+        gap:1.6rem 1.5rem;
+        .menu{
+            position:relative;
+            width:calc((100% - 1.5rem) / 2);
+            height:12.3rem;
+            padding:1.2rem;
+            background:#f8f8f8;
+            border-radius:0.4rem;
+            border:1px solid rgba(33,33,33,0.15);
+            .tlt{
+                margin-bottom:0.4rem;
+                font-size:1.8rem;
+                font-weight:600;
+                color:#000;
+                line-height:2.1rem;
+            }
+            .sub{
+                display:block;
+                font-size:1.3rem;
+                font-weight:400;
+                color:#000;
+                line-height:1.6rem;
+            }
+            a{
+                display:block;
+                position:absolute;
+                left:0;
+                top:0;
+                right:0;
+                bottom:0;
+                text-indent:-9999rem;
+                overflow:hidden;
             }
         }
     }

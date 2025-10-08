@@ -1,27 +1,7 @@
 //HEADER==========================================
 //메인페이지 헤더
-#mainHeader{
-    display:flex;
-    justify-content:space-between;
-    position:fixed;
-    z-index:100;
-    top:0;
-    left:0;
-    right:0;
-    height:$header-height;
-    padding:$header-padding;
-    background:$bg-white-fff;
-    .logo{
-        width:4.4rem;
-        background-image:$unnit-logo;
-        background-repeat:no-repeat;
-        overflow:hidden;
-        a {
-            display:block;
-            width:100%;
-            text-indent:-9999rem;
-        }
-    }
+header{
+    
     .btn-noti{
         width:2.4rem;
         height:2.4rem;
@@ -35,51 +15,75 @@
             text-indent:-9999rem;
         }
     }
-}
-//서브 헤더
-#subHeader{
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    position:fixed;
-    top:0;
-    left:0;
-    right:0;
-    height:$header-height;
-    padding:$header-padding;
-    background:$bg-white-fff;
-    .hd-tlt{
-        margin-left:2.4rem;
-        font:700 2rem/2.1rem "Pretendard";
-    }
-    .btn-back{
-        display:block;
-        left:2rem;
-        position:absolute;
-        width:2.4rem;
-        height:2.4rem;
-        background:url(./../images/icon/comm/ico_arrow_left.svg) center no-repeat;
-        overflow:hidden;
-        span{
-            display:block;
-            text-indent:-9999rem;;
-        }
-    }
-    .progress{
-        position:absolute;
+    
+    &#mainHeader{
+        display:flex;
+        justify-content:space-between;
+        position:fixed;
+        z-index:100;
         top:0;
         left:0;
         right:0;
-        height:0.4rem;
-        background:#d9d9d9;
-        .now{
+        height:$header-height;
+        padding:$header-padding;
+        background:$bg-white-fff;
+        .logo{
+            width:4.4rem;
+            background-image:$unnit-logo;
+            background-repeat:no-repeat;
+            overflow:hidden;
+            a {
+                display:block;
+                width:100%;
+                text-indent:-9999rem;
+            }
+        }
+    }
+    //서브 헤더
+    &#subHeader{
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+        position:fixed;
+        top:0;
+        left:0;
+        right:0;
+        height:$header-height;
+        padding:$header-padding;
+        background:$bg-white-fff;
+        .hd-tlt{
+            margin-left:2.4rem;
+            font:700 2rem/2.1rem "Pretendard";
+        }
+        .btn-back{
             display:block;
+            left:2rem;
             position:absolute;
-            left:0;
+            width:2.4rem;
+            height:2.4rem;
+            background:url(./../images/icon/comm/ico_arrow_left.svg) center no-repeat;
+            overflow:hidden;
+            span{
+                display:block;
+                text-indent:-9999rem;;
+            }
+        }
+        .progress{
+            position:absolute;
             top:0;
-            width:var(--progress);
+            left:0;
+            right:0;
             height:0.4rem;
-            background:#212121;
+            background:#d9d9d9;
+            .now{
+                display:block;
+                position:absolute;
+                left:0;
+                top:0;
+                width:var(--progress);
+                height:0.4rem;
+                background:#212121;
+            }
         }
     }
 }

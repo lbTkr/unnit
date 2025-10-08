@@ -151,7 +151,20 @@ i, address {
   font-weight: 700 !important;
 }
 
-#mainHeader {
+header .btn-noti {
+  width: 2.4rem;
+  height: 2.4rem;
+  margin-right: -0.9rem;
+  background-image: url(./../images/icon/comm/ri_notification-2-line.svg);
+  background-repeat: no-repeat;
+  background-position: center;
+  overflow: hidden;
+}
+header .btn-noti span {
+  display: block;
+  text-indent: -9999rem;
+}
+header#mainHeader {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
@@ -167,32 +180,18 @@ i, address {
   padding: 1.1rem 2rem;
   background: #fff;
 }
-#mainHeader .logo {
+header#mainHeader .logo {
   width: 4.4rem;
   background-image: url(./../images/logo/logo_unnit.svg);
   background-repeat: no-repeat;
   overflow: hidden;
 }
-#mainHeader .logo a {
+header#mainHeader .logo a {
   display: block;
   width: 100%;
   text-indent: -9999rem;
 }
-#mainHeader .btn-noti {
-  width: 2.4rem;
-  height: 2.4rem;
-  margin-right: -0.9rem;
-  background-image: url(./../images/icon/comm/ri_notification-2-line.svg);
-  background-repeat: no-repeat;
-  background-position: center;
-  overflow: hidden;
-}
-#mainHeader .btn-noti span {
-  display: block;
-  text-indent: -9999rem;
-}
-
-#subHeader {
+header#subHeader {
   display: -webkit-box;
   display: -ms-flexbox;
   display: flex;
@@ -210,11 +209,11 @@ i, address {
   padding: 1.1rem 2rem;
   background: #fff;
 }
-#subHeader .hd-tlt {
+header#subHeader .hd-tlt {
   margin-left: 2.4rem;
   font: 700 2rem/2.1rem "Pretendard";
 }
-#subHeader .btn-back {
+header#subHeader .btn-back {
   display: block;
   left: 2rem;
   position: absolute;
@@ -223,11 +222,11 @@ i, address {
   background: url(./../images/icon/comm/ico_arrow_left.svg) center no-repeat;
   overflow: hidden;
 }
-#subHeader .btn-back span {
+header#subHeader .btn-back span {
   display: block;
   text-indent: -9999rem;
 }
-#subHeader .progress {
+header#subHeader .progress {
   position: absolute;
   top: 0;
   left: 0;
@@ -235,7 +234,7 @@ i, address {
   height: 0.4rem;
   background: #d9d9d9;
 }
-#subHeader .progress .now {
+header#subHeader .progress .now {
   display: block;
   position: absolute;
   left: 0;
@@ -1295,4 +1294,91 @@ footer#btnArea .btn-action2:disabled {
   color: #737373;
   line-height: 1.4rem;
   text-align: right;
+}
+
+/* 언니(기술자)화면**********************************************/
+.unnie-menu-wrap {
+  padding: 1.6rem 2rem 0;
+}
+.unnie-menu-wrap .box-notice {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  margin-bottom: 1.6rem;
+}
+.unnie-menu-wrap .box-notice .tlt {
+  margin-bottom: 0.8rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #212121;
+  line-height: 1.8rem;
+}
+.unnie-menu-wrap .box-notice .tlt::before {
+  content: "📌";
+  display: inline-block;
+}
+.unnie-menu-wrap .box-notice .btn-edit {
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: #8d8d8d;
+  line-height: 1.7rem;
+}
+.unnie-menu-wrap .box-notice .noti {
+  width: 100%;
+  padding: 1rem;
+  font-size: 1.6rem;
+  line-height: 2.1rem;
+  color: #141414;
+  background: #fafafa;
+  border-radius: 0.4rem;
+  border: 1px solid rgba(33, 33, 33, 0.15);
+}
+.unnie-menu-wrap .box-menu {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  gap: 1.6rem 1.5rem;
+}
+.unnie-menu-wrap .box-menu .menu {
+  position: relative;
+  width: calc((100% - 1.5rem) / 2);
+  height: 12.3rem;
+  padding: 1.2rem;
+  background: #f8f8f8;
+  border-radius: 0.4rem;
+  border: 1px solid rgba(33, 33, 33, 0.15);
+}
+.unnie-menu-wrap .box-menu .menu .tlt {
+  margin-bottom: 0.4rem;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #000;
+  line-height: 2.1rem;
+}
+.unnie-menu-wrap .box-menu .menu .sub {
+  display: block;
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: #000;
+  line-height: 1.6rem;
+}
+.unnie-menu-wrap .box-menu .menu a {
+  display: block;
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  text-indent: -9999rem;
+  overflow: hidden;
 }/*# sourceMappingURL=mypage.css.map */
