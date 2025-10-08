@@ -739,27 +739,6 @@
             line-height:1.6rem;
             text-align:center;
         }
-        .textarea{
-            #reviewTextarea{
-                width:100%;
-                height:12rem;
-                padding:1.1rem 1.3rem;
-                font-size:1.6rem;
-                font-weight:400;
-                line-height:1.9rem;
-                background:#fafafa;
-                border:1px solid #d9d9d9;
-                border-radius:0.8rem;
-            }
-            .text-count{
-                margin-top:0.4rem;
-                width:100%;
-                font-size:1.2rem;
-                color:#737373;
-                line-height:1.4rem;
-                text-align:right;
-            }
-        }
     }
 }
 
@@ -839,6 +818,68 @@
                 text-indent:-9999rem;
                 overflow:hidden;
             }
+        }
+    }
+}
+
+//소개글 수정
+#editIntro{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    height:100%;
+    padding:0 2rem;
+    //상단 페이지 안내 영역
+    .head-explaination{
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        padding:1.6rem 0;
+        .name{
+            margin-bottom:1rem;
+            font-size:2rem;
+            font-weight:700;
+            color:#000;
+            line-height:2.4rem;
+        }
+        .text{
+            font-size:1.4rem;
+            font-weight:400;
+            color:#141414;
+            line-height:2.1rem;
+            text-align:center;
+        }
+    }
+    //설명입력
+    .wrap-introduce-text{
+        width:100%;
+        .introduce{
+            padding:2.4rem 0 0;
+            .tlt{
+                margin-bottom:1rem;
+                font-size:1.8rem;
+                font-weight:700;
+                color:#000;
+                line-height:2.1rem;
+                text-align:center;
+            }
+        }
+    }
+    .btn-underline{
+        display:block;
+        position:relative;
+        margin-top:auto;
+        padding-bottom:0.2rem;
+        font-size:1.4rem;
+        color:#aaa;
+        line-height:1.7rem;
+        &::after{
+            content:'';
+            display:block;
+            position:absolute;
+            width:100%;
+            height:1px;
+            background:#aaa;
         }
     }
 }
