@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>언닛 | 리뷰</title>
+    <link rel="stylesheet" href="./../../resource/css/mypage.css">
+</head>
+<body>
+    <div class="wrap-mypage">
+        <!-- main page header -->
+        <header id="myPageHeader" contain="back">
+            <h1 class="tlt">리뷰</h1>
+            <button type="button" class="btn-back"><span class="hide">이전 페이지로 이동</span></button>
+        </header>
+
+        <!-- 메인영역 -->
+        <main id="myPage">
+
+            <!-- 리뷰페이지 -->
+            <section class="reviewSec">
+                <!-- 제공서비스 정보 -->
+                <div class="unnie-info">
+                    <div class="pic" style="background-image:url(/resource/images/icon/review/ico_air_conditioner.svg);"></div>
+                    <p class="service-name">에어컨 청소</p>
+                    <p class="business-name">청하홈케어</p>
+                </div>
+
+                <!-- 별점 영역 -->
+                <div class="review-star">
+                    <article class="ask-box">
+                        <p class="ask">기술자 언니는 친절했나요?</p>
+                        <div class="star-input">
+                            <input type="radio" name="star1" id="p1_5" value="5"><label for="p1_5">5</label>
+                            <input type="radio" name="star1" id="p1_4" value="4"><label for="p1_4">4</label>
+                            <input type="radio" name="star1" id="p1_3" value="3"><label for="p1_3">3</label>
+                            <input type="radio" name="star1" id="p1_2" value="2"><label for="p1_2">2</label>
+                            <input type="radio" name="star1" id="p1_1" value="1"><label for="p1_1">1</label>
+                        </div>
+                    </article>
+                    <!-- // -->
+                    <article class="ask-box">
+                        <p class="ask">청소는 깨끗이 되었나요?</p>
+                        <div class="star-input">
+                            <input type="radio" name="star2" id="p2_5" value="5"><label for="p2_5">5</label>
+                            <input type="radio" name="star2" id="p2_4" value="4"><label for="p2_4">4</label>
+                            <input type="radio" name="star2" id="p2_3" value="3"><label for="p2_3">3</label>
+                            <input type="radio" name="star2" id="p2_2" value="2"><label for="p2_2">2</label>
+                            <input type="radio" name="star2" id="p2_1" value="1"><label for="p2_1">1</label>
+                        </div>
+                    </article>
+                    <!-- // -->
+                    <article class="ask-box">
+                        <p class="ask">서비스를 다시 이용하고 싶나요?</p>
+                        <div class="star-input">
+                            <input type="radio" name="star3" id="p3_5" value="5"><label for="p3_5">5</label>
+                            <input type="radio" name="star3" id="p3_4" value="4"><label for="p3_4">4</label>
+                            <input type="radio" name="star3" id="p3_3" value="3"><label for="p3_3">3</label>
+                            <input type="radio" name="star3" id="p3_2" value="2"><label for="p3_2">2</label>
+                            <input type="radio" name="star3" id="p3_1" value="1"><label for="p3_1">1</label>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- 상세 리뷰 영역 -->
+                <div class="review-detail">
+                    <p class="tlt">어떤 점이 좋으셨나요?</p>
+                    <p class="sub">건설적인 피드백은 기술자 언니에게 전달해 드려요.</p>
+                    <div class="textarea">
+                        <textarea id="reviewTextarea" placeholder="최소 10자 이상 입력해 주세요."></textarea>
+                        <div class="text-count"><span>0</span>/5,000</div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- 하단 버튼 영역 -->
+        <footer id="btnArea">
+            <button type="button" class="btn-action2">
+                <span>리뷰 작성 완료</span>
+            </button>
+        </footer>
+    </div>
+
+    <script src="./../../resource/js/uiControl.js"></script>
+</body>
+</html>

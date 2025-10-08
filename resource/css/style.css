@@ -288,6 +288,29 @@ footer#btnArea .btn-action span {
 footer#btnArea .btn-action:disabled {
   background: #aaa;
 }
+footer#btnArea .btn-action2 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  width: 100%;
+  height: 4.8rem;
+  border: 1px solid #212121;
+  background: #fff;
+  border-radius: 0.8rem;
+}
+footer#btnArea .btn-action2 span {
+  font: 700 1.6rem/2.1rem "Pretendard";
+  color: #fff;
+}
+footer#btnArea .btn-action2:disabled {
+  background: #aaa;
+}
 
 #utilMenu {
   display: -webkit-box;

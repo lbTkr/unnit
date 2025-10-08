@@ -118,8 +118,29 @@ footer{
             background:#212121;
             border-radius:0.8rem;
             span{
-                font:700 1.6rem/2.1rem "Pretendard";
+                font-size:1.6rem;
+                font-weight:700;
                 color:$color-white-fff;
+                line-height:2.1rem;
+            }
+            &:disabled{
+                background:#aaa;
+            }
+        }
+        .btn-action2{
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            width:100%;
+            height:$action-btn-height;
+            border:1px solid #212121;
+            background:$bg-white-fff;
+            border-radius:0.8rem;
+            span{
+                font-size:1.6rem;
+                font-weight:700;
+                color:#212121;
+                line-height:2.1rem;
             }
             &:disabled{
                 background:#aaa;

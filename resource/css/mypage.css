@@ -282,10 +282,37 @@ footer#btnArea .btn-action {
   border-radius: 0.8rem;
 }
 footer#btnArea .btn-action span {
-  font: 700 1.6rem/2.1rem "Pretendard";
+  font-size: 1.6rem;
+  font-weight: 700;
   color: #fff;
+  line-height: 2.1rem;
 }
 footer#btnArea .btn-action:disabled {
+  background: #aaa;
+}
+footer#btnArea .btn-action2 {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  width: 100%;
+  height: 4.8rem;
+  border: 1px solid #212121;
+  background: #fff;
+  border-radius: 0.8rem;
+}
+footer#btnArea .btn-action2 span {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #212121;
+  line-height: 2.1rem;
+}
+footer#btnArea .btn-action2:disabled {
   background: #aaa;
 }
 
@@ -1122,4 +1149,150 @@ footer#btnArea .btn-action:disabled {
   font-weight: 500;
   color: #fff;
   line-height: 1.7rem;
+}
+
+.reviewSec .unnie-info {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  position: relative;
+  padding: 0.8rem 0 2rem;
+}
+.reviewSec .unnie-info .pic {
+  width: 4.8rem;
+  height: 4.8rem;
+  margin-bottom: 0.8rem;
+}
+.reviewSec .unnie-info .service-name {
+  margin-bottom: 0.4rem;
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #212121;
+  line-height: 2.1rem;
+}
+.reviewSec .unnie-info .business-name {
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: #737373;
+  line-height: 1.9rem;
+}
+.reviewSec .unnie-info::after {
+  content: "";
+  display: block;
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 4.8rem;
+  height: 1px;
+  background: rgba(33, 33, 33, 0.15);
+  margin-left: -2.4rem;
+}
+.reviewSec .review-star {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 3rem;
+  padding: 2.4rem 0 1.6rem;
+}
+.reviewSec .review-star .ask-box .ask {
+  margin-bottom: 0.8rem;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #000;
+  line-height: 1.7rem;
+  text-align: center;
+}
+.reviewSec .review-star .ask-box .star-input {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  gap: 0.8rem;
+  direction: rtl;
+  position: relative;
+}
+.reviewSec .review-star .ask-box .star-input input {
+  position: absolute;
+  left: 0;
+  top: 0;
+}
+.reviewSec .review-star .ask-box .star-input input + label {
+  display: block;
+  width: 2.8rem;
+  height: 2.8rem;
+  -webkit-mask-image: url(./../images/icon/review/ico_star.svg);
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-size: 2.8rem;
+  -webkit-mask-position: center;
+  mask-image: url(./../images/icon/review/ico_star.svg);
+  mask-repeat: no-repeat;
+  mask-size: 2.8rem;
+  mask-position: center;
+  background-color: #d7d7d7;
+}
+.reviewSec .review-star .ask-box .star-input input:checked + label {
+  background-color: #212121;
+}
+.reviewSec .review-star .ask-box .star-input input:checked + label ~ label {
+  background: #212121;
+}
+.reviewSec .review-detail {
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  padding: 2.4rem 2rem 0;
+}
+.reviewSec .review-detail .tlt {
+  margin-bottom: 0.4rem;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #000;
+  line-height: 2.1rem;
+  text-align: center;
+}
+.reviewSec .review-detail .sub {
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: #000;
+  line-height: 1.6rem;
+  text-align: center;
+}
+.reviewSec .review-detail .textarea #reviewTextarea {
+  width: 100%;
+  height: 12rem;
+  padding: 1.1rem 1.3rem;
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 1.9rem;
+  background: #fafafa;
+  border: 1px solid #d9d9d9;
+  border-radius: 0.8rem;
+}
+.reviewSec .review-detail .textarea .text-count {
+  margin-top: 0.4rem;
+  width: 100%;
+  font-size: 1.2rem;
+  color: #737373;
+  line-height: 1.4rem;
+  text-align: right;
 }/*# sourceMappingURL=mypage.css.map */
