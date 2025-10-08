@@ -1455,4 +1455,78 @@ footer#btnArea .btn-action2:disabled {
   width: 100%;
   height: 1px;
   background: #aaa;
+}
+
+#editService .service {
+  position: relative;
+}
+#editService .service .tlt {
+  padding: 0 2rem;
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #212121;
+  line-height: 1.8rem;
+}
+#editService .service .line-info li {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  padding: 1.6rem 2rem;
+  border-bottom: 1px solid rgba(33, 33, 33, 0.15);
+}
+#editService .service .line-info li:not(.token) {
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+}
+#editService .service .line-info li:not(.token) div:first-of-type {
+  -webkit-box-flex: 0;
+      -ms-flex: none;
+          flex: none;
+  width: 12rem;
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: #8d8d8d;
+  line-height: 1.9rem;
+}
+#editService .service .line-info li:not(.token) div:last-of-type {
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: #212121;
+  line-height: 1.9rem;
+}
+#editService .service .line-info li.token > div {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 1rem;
+}
+#editService .service .line-info li.token > div span {
+  display: block;
+  padding: 0.8rem 2rem;
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: #000;
+  line-height: 1.7rem;
+  border: 1px solid rgba(33, 33, 33, 0.15);
+  border-radius: 5rem;
+}
+#editService .service .btn-edit {
+  display: block;
+  position: absolute;
+  right: 2rem;
+  top: 0;
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: #767676;
+  line-height: 1.4rem;
+}
+#editService .service + .service {
+  margin-top: 3.2rem;
 }/*# sourceMappingURL=mypage.css.map */

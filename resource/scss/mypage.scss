@@ -883,3 +883,72 @@
         }
     }
 }
+
+//서비스 수정
+#editService{
+    .service{
+        position:relative;
+        .tlt{
+            padding:0 2rem;
+            font-size:1.4rem;
+            font-weight:600;
+            color:#212121;
+            line-height:1.8rem;
+        }
+        .line-info{
+            li{
+                display:flex;
+                align-items:center;
+                padding:1.6rem 2rem;
+                border-bottom:1px solid rgba(33,33,33,0.15);
+            }
+            li:not(.token){
+                justify-content:space-between;
+                div:first-of-type{
+                    flex:none;
+                    width:12rem;
+                    font-size:1.6rem;
+                    font-weight:400;
+                    color:#8d8d8d;
+                    line-height:1.9rem;
+                }
+                div:last-of-type{
+                    font-size:1.6rem;
+                    font-weight:400;
+                    color:#212121;
+                    line-height:1.9rem;
+                }
+            }
+            li.token{
+                >div{
+                    display:flex;
+                    align-items:center;
+                    gap:1rem;
+                    span{
+                        display:block;
+                        padding:0.8rem 2rem;
+                        font-size:1.4rem;
+                        font-weight:400;
+                        color:$color-black-00;
+                        line-height:1.7rem;
+                        border:1px solid rgba(33,33,33,0.15);
+                        border-radius:5rem;
+                    }
+                }
+            }
+        }
+        .btn-edit{
+            display:block;
+            position:absolute;
+            right:2rem;
+            top:0;
+            font-size:1.2rem;
+            font-weight:400;
+            color:#767676;
+            line-height:1.4rem;
+        }
+        &+.service{
+            margin-top:3.2rem;
+        }
+    }
+}
